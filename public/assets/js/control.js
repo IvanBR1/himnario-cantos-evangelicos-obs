@@ -177,6 +177,8 @@ function buildDisplaySequence(hymn, mode) {
 }
 
 function selectHymn(hymn, preferredIndex = 0) {
+  clearTimeout(searchTimer);
+  elements.search.blur();
   $('program-panel').open = false;
   selectedHymn = hymn;
   elements.collection.value = hymn.collectionId;
@@ -566,8 +568,16 @@ document.addEventListener('DOMContentLoaded', async () => {
     searchHymns(elements.search.value.includes('.') ? '' : elements.search.value);
   });
   elements.search.addEventListener('keydown', event => {
-    if (event.key === 'Enter' && searchResults[0]) { event.preventDefault(); selectHymn(searchResults[0]); }
+    if (event.key === 'Enter' && !event.isComposing) {
+      event.preventDefault();
+      if (elements.dropdown.classList.contains('visible') && searchResults[0]) selectHymn(searchResults[0]);
+    }
     if (event.key === 'Escape') elements.dropdown.classList.remove('visible');
+  });
+  window.addEventListener('blur', () => {
+    clearTimeout(searchTimer);
+    elements.dropdown.classList.remove('visible');
+    elements.search.blur();
   });
   document.addEventListener('click', event => {
     if (!elements.search.contains(event.target) && !elements.dropdown.contains(event.target)) elements.dropdown.classList.remove('visible');

@@ -7,10 +7,10 @@ function setup() {
   const nodes = new Map();
   const storage = new Map();
   const getNode = id => {
-    if (!nodes.has(id)) nodes.set(id, { value: '', textContent: '', innerHTML: '', classList: { remove() {} }, querySelectorAll() { return []; }, setAttribute(key, value) { this[key] = value; } });
+    if (!nodes.has(id)) nodes.set(id, { value: '', textContent: '', innerHTML: '', blur() {}, classList: { remove() {} }, querySelectorAll() { return []; }, setAttribute(key, value) { this[key] = value; } });
     return nodes.get(id);
   };
-  const context = vm.createContext({ window: { BibleThemeDefaults: {} }, document: { getElementById: getNode, addEventListener() {} }, localStorage: { setItem(k, v) { storage.set(k, v); }, getItem(k) { return storage.get(k); } } });
+  const context = vm.createContext({ clearTimeout, window: { BibleThemeDefaults: {} }, document: { getElementById: getNode, addEventListener() {} }, localStorage: { setItem(k, v) { storage.set(k, v); }, getItem(k) { return storage.get(k); } } });
   vm.runInContext(fs.readFileSync(path.join(__dirname, '../public/assets/js/control.js'), 'utf8'), context);
   return { context, storage, getNode, run: code => vm.runInContext(code, context) };
 }
