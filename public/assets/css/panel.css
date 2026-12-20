@@ -116,8 +116,15 @@ select:focus, input:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgb
 .preview-verse .verse-text { position: relative; z-index: 1; color: #f4f6f9; white-space: pre-line; }
 .preview-verse.current .verse-text { max-width: 92%; font-family: Georgia, serif; font-size: clamp(19px, 2.2vw, 27px); line-height: 1.45; }
 .preview-verse.next .verse-text { color: #aeb6c2; font-size: 11px; line-height: 1.55; }
-.preview-verse[data-cover-theme]:not([data-cover-theme=""]) .preview-cover-title { color: var(--cover-title-color); font-size: calc(1em * var(--cover-title-scale)); font-weight: var(--cover-title-weight); line-height: 1.15; letter-spacing: var(--cover-title-spacing); }
-.preview-verse[data-cover-theme]:not([data-cover-theme=""]) .preview-cover-section { margin-top: 1.2em; padding-top: .85em; border-top: 1px solid var(--cover-rule-color); color: var(--cover-section-color); font-size: calc(1em * var(--cover-section-scale)); line-height: 1.5; }
+.preview-verse .hymn-cover-title { color: var(--cover-title-color); font-size: calc(1em * var(--cover-title-scale)); font-weight: var(--cover-title-weight); line-height: 1.15; letter-spacing: var(--cover-title-spacing); }
+.preview-verse .hymn-cover-author { margin-top: .65em; color: var(--cover-title-color); font-family: 'Open Sans', sans-serif; font-size: max(10px, .52em); line-height: 1.35; }
+.preview-verse .hymn-cover-section { margin-top: 1.2em; padding-top: .85em; border-top: 1px solid var(--cover-rule-color); color: var(--cover-section-color); font-size: calc(1em * var(--cover-section-scale)); line-height: 1.5; }
+.preview-verse .hymn-response { font-size: .86em; font-style: italic; opacity: .94; }
+.preview-verse .hymn-mark { font-size: .55em; line-height: 0; vertical-align: super; }
+.preview-verse .hymn-note, .preview-verse .hymn-cover-note { font-size: max(10px, .52em); font-style: italic; opacity: .88; }
+.preview-verse .hymn-cover-note { margin-top: .85em; color: var(--cover-title-color); }
+.selection-meta .hymn-note { margin-top: 3px; font-style: italic; color: #bec9d9; }
+.selection-meta .hymn-note:empty { display: none; }
 .preview-verse[data-cover-theme="editorial"] .verse-text { padding: 14px; background: #f6eddf; border-radius: 4px; }
 .part-badge { padding: 4px 8px; border-radius: 99px; background: rgba(79,143,240,.14); color: #8bb6f7; font-size: 8px; }
 .part-badge:empty { display: none; }

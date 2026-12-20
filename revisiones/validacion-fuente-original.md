@@ -10,7 +10,7 @@ las letras ni los autores durante esta revisión.
 | Himnario | 550 entradas, incluidas las variantes 428 a/b y 429 a/b/c |
 | Himnario Esforzador | 163 entradas |
 | Títulos | 713 coincidentes, reuniendo los títulos divididos en varios renglones |
-| Líneas cantadas | 12,746 coincidentes en texto y orden |
+| Líneas cotejadas | 12,746 coincidentes en texto y orden antes de separar las indicaciones y la traducción al pie |
 | Créditos | 712 entradas localizadas y cotejadas con sus nombres o transcripciones originales |
 | Marcas explícitas de estrofa, coro e indicación | Sin discrepancias con las partes importadas |
 | Autores Anónimo | Conservados en 39 himnos como autor, fuera de la letra |
@@ -41,6 +41,22 @@ campo autor `Desconocido`. Esta revisión acredita la coincidencia con el docume
 no una investigación bibliográfica independiente sobre la autoría.
 
 ## Observaciones revisadas
+
+De las 12,746 líneas cotejadas, 12,742 se presentan como letra. En el Esforzador
+se separaron tres indicaciones que figuraban entre los versos del documento,
+y en el Himnario 74 se identificó una traducción al pie.
+
+| Himno | Tratamiento |
+| --- | --- |
+| 28, 77 y 142 | Conservan su cierre «Al final» después del último coro en los modos con coros. |
+| 70 | «Al final» introduce las dos líneas de cierre. «(si, al hogar)» sigue en el coro. |
+| 87 | La secuencia 1 2 1 3 4 sitúa «Coro último» después de la segunda estrofa. |
+| 148 | La opción de cantar en canon se presenta como nota en el panel y la portada. |
+| 159 | Se mantiene el orden escrito de sus coros numerados. |
+
+Las respuestas cantadas entre paréntesis de 20 himnos se marcaron explícitamente
+para darles un formato secundario. La traducción al pie del Himnario 74
+acompaña ahora a la línea con su llamada de asterisco.
 
 - **Himno 545, En los campos de Judea:** el documento confirma que
   `coro angelical cantó:` es la segunda línea de la primera estrofa. El TXT actual

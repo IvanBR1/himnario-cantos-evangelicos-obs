@@ -31,20 +31,46 @@ function parseSource(text, filename = '<fuente>') {
   let section = null;
   let hymn = null;
   let part = null;
+  let performanceOrder = null;
   let lineNumber = 0;
   function requireValue(condition, message) {
     if (!condition) throw new Error(`${filename}:${lineNumber}: ${message}`);
   }
   const fields = value => value.split(' | ').map(field => field.trim());
+  function parseAnnotatedLine(line) {
+    const chunks = line.split(/\[\[(respuesta|marca|nota)\|(.+?)\]\]/gu);
+    const segments = [];
+    for (let index = 0; index < chunks.length; index += 3) {
+      const literal = chunks[index];
+      requireValue(!/\[\[|\]\]/u.test(literal), 'Marca de letra inválida');
+      if (literal) segments.push({ text: literal });
+      if (chunks[index + 1]) {
+        const text = chunks[index + 2];
+        requireValue(text.trim() && !/\[\[|\]\]/u.test(text), 'Marca de letra vacía o anidada');
+        segments.push({ type: chunks[index + 1], text });
+      }
+    }
+    return segments;
+  }
   function closePart() {
     if (!part) return;
-    const content = trimBlankEdges(part.lines);
+    const sourceLines = trimBlankEdges(part.lines);
+    const annotations = {};
+    const content = sourceLines.map((line, index) => {
+      if (!/\[\[|\]\]/u.test(line)) return line;
+      const segments = parseAnnotatedLine(line);
+      const text = segments.filter(segment => segment.type !== 'nota').map(segment => segment.text).join('');
+      requireValue(text.trim(), 'La nota debe acompañar una línea de letra');
+      annotations[index] = segments;
+      return text;
+    });
     requireValue(content.some(line => line.trim()), 'Parte sin letra');
     const position = hymn.parts.length + 1;
     const depth = Math.max(0, ...content.flatMap(line => [...line.matchAll(/:{2,}/gu)].map(match => match[0].length)));
     hymn.parts.push({ id: position, position, type: part.type, label: part.label, number: part.number,
       explicitNumber: part.number !== null, repeatMarked: depth >= 2, repeatDepth: depth || null,
-      text: content.join('\n'), lines: content, sourceText: content.join('\n') });
+      text: content.join('\n'), lines: content, sourceText: sourceLines.join('\n'),
+      ...(Object.keys(annotations).length ? { annotations } : {}) });
     part = null;
   }
   function closeHymn() {
@@ -57,10 +83,15 @@ function parseSource(text, filename = '<fuente>') {
     hymn.hasChorus = hymn.parts.some(part => part.type === 'chorus');
     hymn.endsWithChorus = hymn.parts.at(-1).type === 'chorus';
     hymn.hasRepetitions = hymn.parts.some(part => part.repeatMarked);
-    hymn.sequence = buildPerformanceSequence(hymn.parts);
+    requireValue(!performanceOrder || performanceOrder.every(id => id <= hymn.parts.length),
+      '@secuencia contiene una parte inexistente');
+    requireValue(!performanceOrder || new Set(performanceOrder).size === hymn.parts.length,
+      '@secuencia debe incluir todas las partes del himno');
+    hymn.sequence = buildPerformanceSequence(hymn.parts, performanceOrder);
     hymn.source.endLine = lineNumber;
     result.hymns.push(hymn);
     hymn = null;
+    performanceOrder = null;
   }
   for (let index = 0; index < lines.length; index++) {
     lineNumber = index + 1;
@@ -80,11 +111,11 @@ function parseSource(text, filename = '<fuente>') {
     const [, command, rawValue = ''] = match;
     const value = rawValue.trim();
     if (command === 'formato') {
-      requireValue(!hasFormat && !collection && value === 'himnario/1', 'Se requiere @formato himnario/1 una sola vez al inicio');
+      requireValue(!hasFormat && !collection && value === 'himnario/2', 'Se requiere @formato himnario/2 una sola vez al inicio');
       hasFormat = true;
       continue;
     }
-    requireValue(hasFormat, 'Falta @formato himnario/1');
+    requireValue(hasFormat, 'Falta @formato himnario/2');
     if (command === 'coleccion') {
       requireValue(!hymn, 'Falta @fin antes de cambiar de colección');
       const [id, name, extra] = fields(value);
@@ -138,22 +169,28 @@ function parseSource(text, filename = '<fuente>') {
     if (command === 'fin') {
       requireValue(!value, '@fin no admite texto');
       closeHymn();
-    } else if (command === 'subtitulo' || Object.hasOwn(CREDIT_ROLES, command)) {
+    } else if (command === 'subtitulo' || command === 'nota' || Object.hasOwn(CREDIT_ROLES, command)) {
       requireValue(!part && !hymn.parts.length && value, 'Los metadatos van antes de la letra');
-      if (command === 'subtitulo') {
-        requireValue(!hymn.subtitle, 'Subtítulo duplicado');
-        hymn.subtitle = value;
+      if (command === 'nota' || command === 'subtitulo') {
+        const key = command === 'nota' ? 'note' : 'subtitle';
+        requireValue(!hymn[key], `@${command} duplicado`);
+        hymn[key] = value;
       } else {
         const [name, details, extra] = fields(value);
         requireValue(name && extra === undefined, 'Crédito inválido');
         hymn.credits.push({ role: CREDIT_ROLES[command], name, ...(details ? { details } : {}), raw: value });
       }
+    } else if (command === 'secuencia') {
+      requireValue(!part && !hymn.parts.length && !performanceOrder, '@secuencia va una sola vez antes de la letra');
+      requireValue(/^[1-9]\d*(?:\s+[1-9]\d*)*$/u.test(value), '@secuencia necesita números de parte positivos');
+      performanceOrder = value.split(/\s+/u).map(Number);
     } else if (Object.hasOwn(PART_TYPES, command)) {
       closePart();
-      const numbered = command === 'estrofa' || command === 'coro';
-      requireValue(numbered ? !value || /^[1-9]\d*$/u.test(value) : command === 'indicacion' ? Boolean(value) : !value,
-        `Valor inválido para @${command}`);
-      const number = numbered && value ? Number(value) : null;
+      const numeric = /^[1-9]\d*$/u.test(value);
+      requireValue(command !== 'estrofa' || !value || numeric, 'Valor inválido para @estrofa');
+      requireValue(command !== 'repeticion' || !value, 'Valor inválido para @repeticion');
+      requireValue(command !== 'indicacion' || value, 'Valor inválido para @indicacion');
+      const number = (command === 'estrofa' || command === 'coro') && numeric ? Number(value) : null;
       part = { type: PART_TYPES[command], number, lines: [], label: command === 'coro' ? (value ? `Coro ${value}` : 'Coro')
         : command === 'indicacion' ? `[${value}]` : value || null };
     } else requireValue(false, `Directiva desconocida: @${command}`);
@@ -220,38 +257,20 @@ if (require.main === module) {
 
 module.exports = { DATABASE_PATH, SOURCE_DIRECTORY, buildDatabase, importDatabase, parseSource };
 
-function buildPerformanceSequence(parts) {
+function buildPerformanceSequence(parts, order) {
   const sourceSequence = parts.map((part) => ({
     position: part.position,
     partId: part.id,
     repeated: false,
     note: null
   }));
-  const choruses = parts.filter((part) => part.type === 'chorus');
-  if (choruses.length !== 1) return { source: sourceSequence, performance: sourceSequence };
+  if (!order) return { source: sourceSequence, performance: sourceSequence };
 
-  const chorus = choruses[0];
-  const performance = [];
-  for (let index = 0; index < parts.length; index += 1) {
-    const part = parts[index];
-    performance.push({
-      position: performance.length + 1,
-      partId: part.id,
-      repeated: false,
-      note: null
-    });
-    if (
-      part.type === 'verse'
-      && part.position > chorus.position
-      && parts[index + 1]?.type !== 'chorus'
-    ) {
-      performance.push({
-        position: performance.length + 1,
-        partId: chorus.id,
-        repeated: true,
-        note: 'Coro repetido por convención'
-      });
-    }
-  }
+  const seen = new Set();
+  const performance = order.map((partId, index) => {
+    const repeated = seen.has(partId);
+    seen.add(partId);
+    return { position: index + 1, partId, repeated, note: repeated ? 'Repetición indicada en la fuente' : null };
+  });
   return { source: sourceSequence, performance };
 }

@@ -360,10 +360,19 @@ test("conserva letras y conteo por estrofa en los cuatro modos del visualizador"
       assert.equal(result[0].titleCard.title, `${hymn.displayNumber}. ${hymn.title}`);
       assert.equal(Object.hasOwn(result[0].titleCard, "collection"), false);
       assert.equal(result[0].titleCard.section, context.hymnSectionName(hymn));
+      assert.equal(result[0].titleCard.note, hymn.note || "");
+      for (const credit of hymn.credits) {
+        assert.ok(result[0].titleCard.author.includes(credit.name));
+      }
       const expected = hymn.sequence[order].flatMap((item, index) => {
         const part = hymn.parts.find(part => part.id === item.partId);
-        const texts = mode === "source" || mode === "performance" ? [part.text] : part.lines.filter(line => line.trim());
-        return texts.map(text => ({ text, position: index + 1, id: part.id }));
+        if (mode === "source" || mode === "performance") {
+          return [{ text: part.text, position: index + 1, id: part.id, annotations: part.annotations }];
+        }
+        return part.lines.flatMap((text, lineIndex) => text.trim()
+          ? [{ text, position: index + 1, id: part.id,
+            annotations: part.annotations?.[lineIndex] ? { 0: part.annotations[lineIndex] } : undefined }]
+          : []);
       });
       assert.deepEqual(Array.from(result.slice(1), item => item.text), expected.map(item => item.text));
       assert.deepEqual(Array.from(result.slice(1), item => item.id), expected.map(item => item.id));
@@ -373,6 +382,7 @@ test("conserva letras y conteo por estrofa en los cuatro modos del visualizador"
       assert.equal(context.sequenceProgress(), "Título");
       assert.equal(context.hymnReference(), "Título");
       for (let index = 1; index < result.length; index += 1) {
+        assert.deepEqual(JSON.stringify(result[index].annotations), JSON.stringify(expected[index - 1].annotations));
         vm.runInContext(`currentIndex = ${index};`, context);
         const progress = `${expected[index - 1].position} / ${hymn.sequence[order].length}`;
         assert.equal(context.sequenceProgress(), progress);
@@ -383,7 +393,7 @@ test("conserva letras y conteo por estrofa en los cuatro modos del visualizador"
           const expectedLabel = part.label && !/^\d+$/u.test(part.label) ? part.label : `Estrofa ${part.label || part.number || ordinal}`;
           assert.equal(context.partLabel(part), expectedLabel);
         }
-        if (part.type === "chorus") assert.equal(context.partLabel(part), "Coro");
+        if (part.type === "chorus") assert.equal(context.partLabel(part), part.number ? "Coro" : part.label);
       }
     }
   }

@@ -53,7 +53,7 @@ function setSearchClearButton() {
 
 function partLabel(item) {
   if (item.type === 'title') return 'Título';
-  if (item.type === 'chorus') return 'Coro';
+  if (item.type === 'chorus') return item.number ? 'Coro' : (item.label || 'Coro');
   if (item.type === 'repetition') return 'Repetición';
   if (item.type === 'verse' && !item.label && item.verseNumber) return `Estrofa ${item.verseNumber}`;
   return item.label && /^\d+$/.test(item.label) ? `Estrofa ${item.label}` : (item.label || 'Estrofa');
@@ -100,6 +100,7 @@ function sendCurrentLine() {
   sendCommand({
     action: 'load', content: item.text, reference: item.type === 'title' ? '' : hymnReference(item), show: isVisible,
     titleCard: item.type === 'title' ? item.titleCard : null,
+    lines: item.lines, annotations: item.annotations,
     themeId: selectedThemeId, settings: themeSettings
   });
 }
@@ -119,19 +120,8 @@ function updatePreview() {
 
 function renderPartPreview(container, part, fallback) {
   const text = container.querySelector('.verse-text');
-  text.textContent = '';
   container.dataset.coverTheme = part?.type === 'title' ? selectedThemeId : '';
-  if (part?.type !== 'title') {
-    text.textContent = part?.text || fallback;
-    return;
-  }
-  for (const key of ['title', 'section']) {
-    if (!part.titleCard[key]) continue;
-    const line = document.createElement('div');
-    line.className = `preview-cover-${key}`;
-    line.textContent = part.titleCard[key];
-    text.appendChild(line);
-  }
+  window.HymnContent.render(text, part || { text: fallback });
 }
 
 function selectLine(index) {
@@ -153,9 +143,15 @@ function loadSequence(preferredIndex = 0) {
 
 function buildDisplaySequence(hymn, mode) {
   const parts = new Map(hymn.parts.map(part => [part.id, part]));
+  const creditLabels = { author: 'Autor', translator: 'Traducción', lyricist: 'Letra',
+    composer: 'Música', arranger: 'Arreglo', adapter: 'Adaptación', source: 'Fuente' };
+  const credits = (hymn.credits || []).map(credit =>
+    `${creditLabels[credit.role]}: ${credit.name}${credit.details ? ' ' + credit.details : ''}`);
   const titleCard = {
     title: `${hymn.displayNumber}. ${hymn.title}`,
-    section: hymnSectionName(hymn)
+    author: credits.join(' · '),
+    section: hymnSectionName(hymn),
+    note: hymn.note || ''
   };
   const order = mode === 'performance' || mode === 'performanceLines' ? 'performance' : 'source';
   const verseNumbers = new Map();
@@ -171,9 +167,11 @@ function buildDisplaySequence(hymn, mode) {
     partPosition: index + 1, partTotal: entries.length
   }));
   const content = mode === 'lines' || mode === 'performanceLines'
-    ? orderedParts.flatMap(part => part.lines.filter(line => line.trim()).map(line => ({ ...part, text: line, lines: [line] })))
+    ? orderedParts.flatMap(part => part.lines.flatMap((line, index) => line.trim()
+      ? [{ ...part, text: line, lines: [line], annotations: part.annotations?.[index] ? { 0: part.annotations[index] } : undefined }]
+      : []))
     : orderedParts;
-  return [{ type: 'title', titleCard, text: [titleCard.title, titleCard.section].filter(Boolean).join('\n') }, ...content];
+  return [{ type: 'title', titleCard, text: Object.values(titleCard).filter(Boolean).join('\n') }, ...content];
 }
 
 function selectHymn(hymn, preferredIndex = 0) {
@@ -188,6 +186,7 @@ function selectHymn(hymn, preferredIndex = 0) {
   elements.meta.hidden = false;
   elements.title.textContent = `${hymn.displayNumber}. ${hymn.title}`;
   elements.section.textContent = [hymnCollectionName(hymn), hymnSectionName(hymn)].filter(Boolean).join(' · ');
+  $('selected-hymn-note').textContent = hymn.note || '';
   loadSequence(preferredIndex);
   renderProgram();
 }

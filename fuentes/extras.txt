@@ -1,4 +1,4 @@
-@formato himnario/1
+@formato himnario/2
 @coleccion extras | Extras
 
 @himno 1 | GOZO INEFABLE

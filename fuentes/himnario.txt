@@ -1,4 +1,4 @@
-@formato himnario/1
+@formato himnario/2
 @coleccion himnario | Himnario
 
 @seccion I | APERTURA DEL CULTO Y ADORACIÓN
@@ -26,6 +26,7 @@ sobre la tierra. Amén.
 
 @himno 2 | TIERNAS CANCIONES ALZAD AL SEÑOR
 @traductor Vicente Mendoza
+@secuencia 1 2 3 2
 
 @estrofa 1
 Tiernas canciones cantad al Señor,
@@ -117,6 +118,7 @@ ninguno de ellos dejará;
 
 @himno 5 | SER INFINITO, DIOS BONDADOSO
 @autor J. B. Cabrera
+@secuencia 1 2 3 2 4 2 5 2 6 2 7 2
 
 @estrofa 1
 Ser infinito, Dios bondadoso,
@@ -162,6 +164,7 @@ con alegría de corazón.
 
 @himno 6 | TRIBUTAD HONOR A CRISTO
 @autor J. N. de los Santos
+@secuencia 1 2 3 2 4 2 5 2 6 2
 
 @estrofa 1
 Tributad honor a Cristo
@@ -445,6 +448,7 @@ el dulce tributo de su adoración.
 
 @himno 13 | A CRISTO DOY MI CANTO
 @autor Philip Phillips
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 A Cristo doy mi canto;
@@ -480,6 +484,7 @@ los ángeles del cielo.
 
 @himno 14 | ¡SANTO! ¡SANTO! ¡SANTO!
 @autor T. González Valle
+@secuencia 1 2 1 3 1 4 1
 
 @coro
 ¡Santo! ¡Santo! ¡Santo!
@@ -508,6 +513,7 @@ cielos y tierra canten tu Nombre,
 
 @himno 15 | ALABEMOS AL ETERNO
 @autor Thomas M. Westrup
+@secuencia 1 2 3 2
 
 @estrofa 1
 Alabemos al Eterno
@@ -536,6 +542,7 @@ con feliz misión materna natural.
 
 @himno 16 | CON CÁNTICOS SEÑOR
 @traductor Merrel N. Hutchinson
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Con cánticos, Señor, mi corazón y voz
@@ -561,6 +568,7 @@ mil lenguas tu amor cantando siempre están.
 
 @himno 17 | VENID, CANTAD, DE GOZO EN PLENITUD
 @autor Thomas M. Westrup
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Venid, cantad, de gozo en plenitud
@@ -593,6 +601,7 @@ reciba el sello de su Salvador.
 
 @himno 18 | ¡OH, CUÁNTA ALEGRÍA!
 @autor Barbero
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 ¡Oh, cuánta alegría, que plácida calma
@@ -618,6 +627,7 @@ y siempre la llena de un gozo real.
 
 @himno 19 | DULCES MELODÍAS CANTARÉ
 @traductor Speros D. Athans
+@secuencia 1 2 3 2 4 2 5 2 6 2
 
 @estrofa 1
 Dulces melodías cantaré,
@@ -823,6 +833,7 @@ Bendita Trinidad. Amén.
 
 @himno 24 | CUAL MIRRA FRAGANTE
 @traductor H. M.
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Cual mirra fragante que exhala su olor
@@ -1148,6 +1159,7 @@ donde exclama a una voz:
 
 @himno 37 | AL CRISTO QUE YA NACIO EN BELEN
 @autor Eleazar Z. Pérez
+@secuencia 1 2 3 2
 
 @estrofa 1
 Al Cristo que ya nació en Belén,
@@ -1181,6 +1193,7 @@ con su cantar.
 
 @himno 38 | DAD LOOR A DIOS
 @autor Pedro Grado
+@secuencia 1 2 1 3 1 4 1
 
 @coro
 Dad loor a Dios, himnos elevad,
@@ -1262,6 +1275,7 @@ de incienso, oro y mirra, tributo le dan.
 
 @himno 41 | TÚ DEJASTE TU TRONO
 @autor Emily E. S. Elliot
+@secuencia 1 2 3 2 4 2 5 2 6 2
 
 @estrofa 1
 Tú dejaste tu trono y corona por mí,
@@ -1303,6 +1317,7 @@ que hay lugar junto a mí para ti”.
 
 @himno 42 | SUENEN DULCES HIMNOS
 @traductor Juan B. Cabrera
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Suenen dulces himnos, gratos al Señor,
@@ -1338,6 +1353,7 @@ tributemos nuestra adoración.
 
 @himno 43 | ANUNCIAN ÁNGELES CANTORES
 @autor Severa Euresti
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Anuncian ángeles cantores
@@ -1368,6 +1384,7 @@ Jesús la Redención nos da.
 
 @himno 44 | ESTRELLITA QUE ALUMBRASTE
 @autor Gregorio R. de la Vega
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Estrellita que alumbraste
@@ -1426,6 +1443,7 @@ astro de eterno fulgor.
 
 @himno 46 | OTRA VEZ NACIONES ESCUCHAD
 @autor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Otra vez naciones escuchad,
@@ -1510,6 +1528,7 @@ Jesús, Emmanuel. Amén
 
 @himno 48 | VENID, FIELES TODOS
 @traductor Juan B. Cabrera
+@secuencia 1 2 3 2 4 2 5 2 6 2
 
 @estrofa 1
 Venid, fieles todos, a Belén marchemos,
@@ -1544,6 +1563,7 @@ por siglos eternos te adore el hombre.
 
 @himno 49 | JUBILOSA CANTE LA CRISTIANA GREY
 @autor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Jubilosa cante la cristiana grey
@@ -1604,6 +1624,7 @@ eternizará el bien.
 
 @himno 51 | EN EL TEMPLO SE ENCONTRABA
 @traductor A. y O. L.
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 En el templo se encontraba
@@ -1635,6 +1656,7 @@ la Divina Salvación.
 
 @himno 52 | AL CRISTO VED
 @autor Alejandro Cativiela
+@secuencia 1 2 3 2 4 2 5 2 6 2
 
 @estrofa 1
 Al Cristo ved, de Dios el Hijo Eterno;
@@ -1674,6 +1696,7 @@ arrancar almas al poder del mal.
 
 @himno 53 | MENSAJE MELODIOSO
 @autor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Mensaje melodioso
@@ -1715,6 +1738,7 @@ de Cristo y de su Amor”.
 
 @himno 54 | DIME LA ANTIGUA HISTORIA
 @traductor Juan B. Cabrera
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Dime la antigua historia
@@ -1756,6 +1780,7 @@ traer consolación.
 
 @himno 55 | DEL SANTO AMOR DE CRISTO
 @traductor Vicente Mendoza
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Del santo amor de Cristo,
@@ -1807,6 +1832,7 @@ su incomparable paz.
 
 @himno 56 | AMA EL PASTOR SUS OVEJAS
 @traductor Epigmenio Velasco
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 ¡Ama el Pastor sus ovejas,
@@ -1883,6 +1909,7 @@ te doy de gracia a ti, no dudes: ¡Ven a mí!
 
 @himno 58 | ¿HAS OÍDO LA HISTORIA DE CRISTO?
 @autor Vicente Mendoza
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 ¿Has oído la historia de Cristo,
@@ -1918,6 +1945,7 @@ de mi vida el Señor ya calmó
 
 @himno 59 | GRATO ES CONTAR LA HISTORIA
 @traductor Juan B. Cabrera
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Grato es contar la historia
@@ -1969,6 +1997,7 @@ que tanto supe amar.
 
 @himno 60 | ¿QUIÉN ES ESTE SUPLICANTE?
 @autor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2 5 2 6 2
 
 @estrofa 1
 ¿Quién es este Suplicante
@@ -2008,6 +2037,7 @@ hay en Él Vida Eternal.
 
 @himno 61 | NO HAY CUAL JESÚS OTRO FIEL AMIGO
 @autor Johnson Oatman Jr
+@secuencia 1 2 3 2 4 2 5 2 6 2
 
 @estrofa 1
 No hay cual Jesús otro fiel amigo;
@@ -2194,6 +2224,7 @@ y proclamadle Rey, y proclamadle Rey.
 
 @himno 66 | HERMOSO CUADRO SE MIRÓ
 @autor C. H. Morris
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Hermoso cuadro se miró
@@ -2231,6 +2262,7 @@ y con gran gozo cantarán,
 
 @himno 67 | JUNTO A LA CRUZ DO MURIÓ…
 @traductor Vicente Mendoza
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Junto a la cruz do murió el Salvador,
@@ -2266,6 +2298,7 @@ allí de Dios hallarás el Amor.
 
 @himno 68 | ¡ALABADO EL GRAN MANANTIAL!
 @autor Thomas M. Westrup
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 ¡Alabado el gran manantial
@@ -2306,6 +2339,7 @@ la nívea blancura me dé.
 
 @himno 69 | EN UNA CRUZ DE CRUEL DOLOR
 @traductor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 En una cruz de cruel dolor,
@@ -2341,6 +2375,7 @@ Acógeme en tu gran poder.
 
 @himno 70 | HUBO QUIEN POR MIS CULPAS
 @traductor Pedro Grado
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Hubo quien por mis culpas muriera en la cruz
@@ -2370,6 +2405,7 @@ en su cruz mi pecado llevó.
 
 @himno 71 | EN EL MONTE CALVARIO
 @traductor Speros D. Athans
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 En el monte Calvario
@@ -2413,6 +2449,7 @@ para siempre su Gloria veré.
 
 @himno 72 | CLAVADO EN CRUZ
 @autor W. Mck Darwood
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Clavado en cruz Jesús murió;
@@ -2484,7 +2521,7 @@ nuestra luz, nuestra luz,
 por ti cruelmente ha padecido:
 en la cruz, en la cruz;
 por causa tuya a Dios clamó:
-“Eloi, ¿Lamá Sabactaní?” *
+“Eloi, ¿Lamá Sabactaní?” [[marca|*]][[nota|*Dios mío ¿Porqué me has desamparado?]]
 Ven, míralo, muere por ti,
 en la cruz, en la cruz.
 
@@ -2507,8 +2544,6 @@ los grandes triunfos proclamad
 de aquel en quién tenemos fe:
 hallamos vida eternal al pie
 de la cruz, de la cruz.
-
-*Dios mío ¿Porqué me has desamparado?
 
 @fin
 
@@ -2586,6 +2621,7 @@ el rescate de su amor.
 
 @himno 77 | ROPAJE HERMOSO EL DE MI REY
 @traductor Severa Euresti
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Ropaje hermoso el de mi Rey,
@@ -2656,6 +2692,7 @@ mi gloria está en tu cruz.
 
 @himno 79 | DE LA MUERTE EL IMPERIO VENCIMOS
 @autor Henry C. Thompson
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 De la muerte el imperio vencimos
@@ -2691,6 +2728,7 @@ y a la gloria Jesús nos conduce.
 
 @himno 80 | LAS OBRAS DE TUS MANOS
 @autor Eleazar Z. Pérez
+@secuencia 1 2 1 3 1
 
 @coro
 Las obras de tus manos
@@ -2758,6 +2796,7 @@ para siempre allá en el cielo. ¡Aleluya!
 
 @himno 82 | DEL SEPULCRO TENEBROSO
 @autor Anónimo
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Del sepulcro tenebroso,
@@ -2879,6 +2918,7 @@ Y cantemos sin cesar ¡Aleluya!
 
 @himno 85 | HACIA EL SEPULCRO CAMINAN
 @autor Guillermina Morales F
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Hacia el sepulcro caminan con afán
@@ -2908,13 +2948,14 @@ al que creyó en el Señor, que al fin triunfó.
 
 @himno 86 | AL HUERTO VAN A VISITAR
 @autor Ernesto Barocio
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Al huerto van a visitar
 la tumba en que su cuerpo está.
 Mujeres son que a ungirlo van;
 mas ¿Quién la piedra quitará?
-oh ¿Quién (oh ¿quién) la quitará?
+oh ¿Quién [[respuesta|(oh ¿quién)]] la quitará?
 
 @coro
 Nada temáis; id al huerto;
@@ -2931,19 +2972,20 @@ Clavado fue en dura cruz,
 y allí su vida dio Jesús.
 Sus pies, sus manos besarán;
 mas ¿Quién la piedra quitará?
-Sí ¿Quién (sí ¿quién) la quitará?
+Sí ¿Quién [[respuesta|(sí ¿quién)]] la quitará?
 
 @estrofa 3
 ¿Habéis perdido lo que amáis?
 ¿vuestra esperanza se acabó?
 ¿de un Cristo muerto en busca vais?
 ¡Ya, Dios la piedra removió!
-Sí, Dios, (sí, Dios) la removió.
+Sí, Dios, [[respuesta|(sí, Dios)]] la removió.
 
 @fin
 
 @himno 87 | LA TUMBA LE ENCERRÓ
 @traductor G. P. Simmonds
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 La tumba le encerró, Cristo mi Cristo;
@@ -2971,6 +3013,7 @@ y su poder venció, Cristo el Señor.
 
 @himno 88 | AQUÍ NO ESTÁ
 @traductor Honorato T. Reza
+@secuencia 1 2 3 2
 
 @estrofa 1
 Aquí no está: Cristo Vive,
@@ -2996,6 +3039,7 @@ digno es de honor y de majestad.
 
 @himno 89 | YO SIRVO A JESUCRISTO
 @autor Margarita Nieto
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Yo sirvo a Jesucristo
@@ -3043,6 +3087,7 @@ cual mi Señor.
 
 @himno 90 | MI REDENTOR, EL REY DE GLORIA
 @traductor Thomas M. Westrup
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Mi Redentor el Rey de gloria,
@@ -3112,6 +3157,7 @@ danos Cristo, por tu Amor.
 
 @himno 92 | CANTARÉ A JESÚS DE MI ALMA REY
 @autor Speros D. Athans
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Cantaré a Jesús de mi alma Rey,
@@ -3155,6 +3201,7 @@ y los placeres que el fiel disfrutará?
 
 @himno 93 | LOOR AL INMORTAL E INVISIBLE REY
 @autor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Loor al Inmortal e Invisible Rey,
@@ -3185,6 +3232,7 @@ himnos y hosannas a Cristo el Señor cantad.
 
 @himno 94 | VED AL CRISTO REY DE GLORIA
 @autor Rev. Thomas Kelly
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Ved al Cristo Rey de Gloria,
@@ -3220,6 +3268,7 @@ adorad a Emmanuel.
 
 @himno 95 | ¡SALVE! CANTAD AL SEÑOR
 @autor Vicente Mendoza
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 ¡Salve! Cantad al Señor,
@@ -3248,6 +3297,7 @@ en hechos tu amor se mostró.
 
 @himno 96 | ME HIRIÓ EL PECADO
 @traductor Pedro Grado
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Me hirió el pecado, fui a Jesús,
@@ -3284,6 +3334,7 @@ al reino del Señor.
 
 @himno 97 | LOORES DAD A CRISTO EL REY
 @autor Tomás M. Westrup
+@secuencia 1 2 3 2 4 2 5 2 6 2
 
 @estrofa 1
 Loores dad a Cristo el Rey,
@@ -3325,6 +3376,7 @@ loemos al Señor.
 
 @himno 98 | SOLEMNES RESUENEN
 @autor Lauss
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Solemnes resuenen los férvidos cantos,
@@ -3358,6 +3410,7 @@ le ofrezcan con puro, con férvido amor.
 
 @himno 99 | ¡VENID! CANTAR SONORO
 @autor Thomas M. Westrup
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 ¡Venid! Cantar sonoro,
@@ -3399,6 +3452,7 @@ con pueblo tan infiel.
 
 @himno 100 | TRONOS Y REINADOS
 @traductor Honorato T. Reza
+@secuencia 1 2 3 2
 
 @estrofa 1
 Tronos y reinados todos perecerán,
@@ -3463,6 +3517,7 @@ y ¡Dios humano! Cual Señor
 
 @himno 102 | ¡TAN DULCE EL NOMBRE DE JESÚS!
 @autor A. Mejía
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 ¡Tan dulce el Nombre de Jesús!
@@ -3498,6 +3553,7 @@ y todos deben ensalzar
 
 @himno 103 | DE JESÚS EL NOMBRE GUARDA
 @traductor Thomas M. Westrup
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 ¡De Jesús el Nombre guarda,
@@ -3527,6 +3583,7 @@ renovando nuestro ser.
 
 @himno 104 | DOQUIERA TU NOMBRE
 @autor Abraham Fernández
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Doquiera tu nombre grandioso resuena,
@@ -3685,6 +3742,7 @@ siempre, siempre, siempre. Amén. Amén.
 
 @himno 109 | LA TIERNA VOZ DEL SALVADOR
 @traductor Pedro Grado
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 La tierna voz del Salvador
@@ -3716,6 +3774,7 @@ la joya que más amo.
 
 @himno 110 | PARTIÓ MI MAESTRO
 @traductor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Partió mi Maestro
@@ -3755,6 +3814,7 @@ me encuentre siempre activo, ferviente y fiel.
 
 @himno 111 | VENDRÁ EL SEÑOR QUE NOS SALVÓ
 @autor Abraham Fernández
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Vendrá el Señor que nos salvó
@@ -3813,6 +3873,7 @@ Y grata comunión para siempre con Jesús.
 
 @himno 113 | LA BIENVENIDA DAREMOS A CRISTO
 @autor Anónimo
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 La bienvenida daremos a Cristo,
@@ -3848,6 +3909,7 @@ sobre la tierra, por todos el Rey.
 
 @himno 114 | UN DÍA MI SEÑOR
 @autor H. C. Ball
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Un día mi Señor viene, viene,
@@ -3883,6 +3945,7 @@ con los que quedan atrás?
 
 @himno 115 | EL GRAN DÍA VIENE
 @traductor Pedro Grado
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 El gran día viene, muy pronto viene,
@@ -3912,6 +3975,7 @@ esperemos a nuestro Señor.
 
 @himno 116 | CUANDO POR NOSOTROS VENGA
 @traductor Cristóbal E. Morales
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Cuando por nosotros venga
@@ -3948,6 +4012,7 @@ para quién nos redimió
 
 @himno 117 | UN ALBA HERMOSA
 @traductor G. Paul S.
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Un alba hermosa, llanto no habrá,
@@ -3977,6 +4042,7 @@ con los que amamos en gloria allá!
 
 @himno 118 | ¡CRISTO YA VIENE!
 @autor G. H. Cook
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 ¡Cristo ya viene! Fieles cristianos,
@@ -4012,6 +4078,7 @@ ven y recibe hoy su amor.
 
 @himno 119 | LA VENIDA MAJESTUOSA
 @traductor J. E. Rosales
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 La venida majestuosa
@@ -4055,6 +4122,7 @@ por su rica bendición.
 
 @himno 120 | CANTEN LOS ÁNGELES CON DULCE VOZ
 @autor H. C. Ball
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Canten los ángeles con dulce voz
@@ -4090,6 +4158,7 @@ Cristo vendrá otra vez.
 
 @himno 121 | DÍA DE VICTORIA
 @traductor H. C. Ball
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Día de Victoria y Gozo Celestial,
@@ -4119,6 +4188,7 @@ con Jesús triunfó el amor.
 
 @himno 122 | PRONTO EL MAESTRO
 @autor Vicente Mendoza
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Pronto el Maestro del cielo vendrá,
@@ -4154,6 +4224,7 @@ todo por vista lo que hoy es por fe.
 
 @himno 123 | VIENE OTRA VEZ NUESTRO SALVADOR
 @autor Leila N. Morris
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Viene otra vez nuestro Salvador,
@@ -4195,6 +4266,7 @@ ya más cercano el tiempo está,
 
 @himno 124 | NUEVAS DE GRAN GOZO DOY
 @traductor Roberto Dalke
+@secuencia 1 2 3 2
 
 @estrofa 1
 Nuevas de gran gozo doy,
@@ -4220,6 +4292,7 @@ a sus pies me postraré:
 
 @himno 125 | ESCUCHAD LA GRATA NUEVA
 @autor Guillermina Morales F
+@secuencia 1 2 3 2
 
 @estrofa 1
 Escuchad la grata nueva:
@@ -4257,6 +4330,7 @@ ya te espera recibir.
 
 @himno 126 | LA NUEVA PROCLAMAD
 @traductor Vicente Mendoza
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 La nueva proclamad, doquier el hombre esté,
@@ -4330,6 +4404,7 @@ recibamos con Amor.
 
 @himno 128 | DIVINO PARACLETO
 @autor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Divino Paracleto,
@@ -4357,6 +4432,7 @@ al mundo, de salvación.
 
 @himno 129 | SANTO ESPÍRITU DIRIGE
 @autor Vicente Mendoza
+@secuencia 1 2 3 2 4 2 5 2 6 2
 
 @estrofa 1
 Santo Espíritu, dirige,
@@ -4399,6 +4475,7 @@ y confiado en su poder.
 
 @himno 130 | SANTO ESPÍRITU DE GRACIA
 @autor Obed Padilla N
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Santo Espíritu de gracia
@@ -4531,6 +4608,7 @@ al infierno bajarán.
 
 @himno 134 | DE TUS MANDATOS TENGO SED
 @traductor Juan N. de los Santos
+@secuencia 1 2 3 2 4 2 5 2 6 2
 
 @estrofa 1
 De tus mandatos tengo sed,
@@ -4582,6 +4660,7 @@ Te quiero yo obedecer.
 
 @himno 135 | ABRE MIS OJOS PARA VER
 @traductor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Abre mis ojos para ver
@@ -4611,6 +4690,7 @@ bálsamo y paz para su ser
 
 @himno 136 | BENDICE ¡OH ALMA! A TU CREADOR
 @traductor Vicente Mendoza
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Bendice ¡oh alma! A tu Creador
@@ -4664,6 +4744,7 @@ sus leyes a guardar.
 
 @himno 137 | ¡OH! CANTÁDMELAS OTRA VEZ
 @traductor Julia Butler
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 ¡Oh! Cantádmelas otra vez,
@@ -4713,6 +4794,7 @@ Jehová de los ejércitos.
 
 @himno 139 | LA LEY DE DIOS PERFECTA ES
 @autor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2 5 2 6 2
 
 @estrofa 1
 La ley de Dios perfecta es,
@@ -4756,6 +4838,7 @@ que goza mientras vive.
 
 @himno 140 | YO ANHELO, JESÚS, TU PALABRA GUARDAR
 @autor Guillermina Morales F
+@secuencia 1 2 3 2
 
 @estrofa 1
 Yo anhelo, Jesús, tu Palabra guardar,
@@ -4818,6 +4901,7 @@ eres un tesoro aquí.
 
 @himno 142 | PADRE, TU PALABRA ES
 @autor Juan B. Cabrera
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Padre tu Palabra
@@ -4887,6 +4971,7 @@ alabando tu excelsa bondad.
 
 @himno 144 | JEHOVÁ ES MI PASTOR
 @traductor Enrique Turrall
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Jehová es mi Pastor,
@@ -4925,6 +5010,7 @@ a la casa de mi Dios iré a morar.
 
 @himno 145 | IGLESIA DE CRISTO
 @traductor Mateo Cosidó
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Iglesia de Cristo reanima el Amor,
@@ -5024,6 +5110,7 @@ en la eterna beatitud.
 
 @himno 148 | ¡FIRMES Y ADELANTE!
 @traductor Juan B. Cabrera
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 ¡Firmes y adelante! Huestes de la fe,
@@ -5376,6 +5463,7 @@ sólo en Ti nos refugiamos
 
 @himno 158 | ¡CUÁN PRECIOSOS LOS MOMENTOS!
 @autor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 ¡Cuán preciosos los momentos
@@ -5411,6 +5499,7 @@ en continua comunión.
 
 @himno 159 | ¡DULCE COMUNIÓN!
 @traductor Pedro Grado
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Dulce Comunión la que gozo ya
@@ -5440,6 +5529,7 @@ de los lazos del engañador.
 
 @himno 160 | A SOLAS AL HUERTO YO VOY
 @traductor Vicente Mendoza
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 A solas al huerto yo voy,
@@ -5469,6 +5559,7 @@ su voz doquier la pena esté.
 
 @himno 161 | ES JESUCRISTO MI AMIGO MEJOR
 @autor Vicente Mendoza
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Es Jesucristo mi amigo mejor,
@@ -5504,6 +5595,7 @@ dándome el gozo de ver su faz.
 
 @himno 162 | DE CRISTO EL AMOR CUÁN PRECIOSO
 @autor Severa Euresti
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 De Cristo el amor, cuán precioso:
@@ -5614,6 +5706,7 @@ vivir en tu presencia y en tu amor.
 
 @himno 166 | LA TENUE SOMBRA
 @autor Severa Euresti
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 La tenue sombra al descender
@@ -5657,6 +5750,7 @@ ven pronto a descansar”.
 
 @himno 167 | DEL PADRE DE LAS LUCES
 @autor Juan B. Cabrera
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Del Padre de las luces,
@@ -5912,6 +6006,7 @@ patria en el cielo.
 
 @himno 174 | MEDITAR EN JESÚS
 @autor Thomas M. Westrup
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Meditar en Jesús ha de ser mi afán,
@@ -5999,6 +6094,7 @@ por fe si alcanzo a percibir tu gloria,
 
 @himno 177 | SEÑOR, MI DIOS, ESCUCHA MI PLEGARIA
 @autor Guillermina Morales F
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Señor, mi Dios, escucha mi plegaria,
@@ -6028,6 +6124,7 @@ y tu querer haré sin vacilar.
 
 @himno 178 | EN LOS INSTANTES DE LA TENTACIÓN
 @autor Gustavo Carrero
+@secuencia 1 2 3 2
 
 @estrofa 1
 En los instantes de la tentación,
@@ -6059,6 +6156,7 @@ y con tu amor yo te seguiré.
 
 @himno 179 | NUESTRO SOL SE PONE YA
 @autor Vicente Mendoza
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Nuestro sol se pone ya,
@@ -6088,6 +6186,7 @@ pueda siempre fiel hacer en tu loor.
 
 @himno 180 | YO TE SUPLICO MI SALVADOR
 @traductor Honorato T. Reza
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Yo te suplico mi Salvador,
@@ -6125,6 +6224,7 @@ cerca de Ti caminaré.
 
 @himno 181 | GRANDE GOZO HAY EN MI ALMA HOY
 @autor Elisa E. Hewith
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Grande gozo hay en mi alma hoy
@@ -6160,6 +6260,7 @@ gozándome en la luz.
 
 @himno 182 | MIS CULPAS TODAS BORRO JESUS
 @autor Vicente Mendoza
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Mis culpas todas borró Jesús,
@@ -6264,6 +6365,7 @@ mi Buen Jesús.
 
 @himno 185 | NO IMPORTA QUE TINIEBLAS
 @traductor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2 5 2 6 2
 
 @estrofa 1
 No importa que tinieblas
@@ -6441,6 +6543,7 @@ de Dios el reino queda.
 
 @himno 190 | CUANDO ESTOY TRISTE
 @traductor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Cuando estoy triste con gran terror,
@@ -6495,6 +6598,7 @@ porque en Él mis venturas hallé::
 
 @himno 192 | ES JESÚS MI TODO EN TODO
 @autor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Es Jesús mi todo en todo,
@@ -6530,6 +6634,7 @@ me consagro a serle fiel.
 
 @himno 193 | SI AL CRUEL ENEMIGO TEMES COMBATIR
 @autor Anónimo
+@secuencia 1 2 3 2 4 2 5 2 6 2
 
 @estrofa 1
 Si al cruel enemigo temes combatir,
@@ -6617,6 +6722,7 @@ El Bendito Salvador.
 
 @himno 195 | SALVO EN LOS FUERTES BRAZOS
 @traductor Juan B. Cabrera
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Salvo en los fuertes brazos
@@ -6668,6 +6774,7 @@ con mi Jesús reinar!
 
 @himno 196 | EN TIEMPO DE LUCHA
 @autor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 En tiempo de lucha y de cruel soledad
@@ -6697,6 +6804,7 @@ Si a mi alma la inunda la cruel ansiedad,
 
 @himno 197 | GUÍAME, ¡OH SALVADOR!
 @traductor Pedro Grado
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Guíame, ¡oh Salvador!
@@ -6726,6 +6834,7 @@ dame ayuda por piedad.
 
 @himno 198 | CUANTO ME ALEGRO
 @autor Tomás M. Westrup
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 ¡Cuánto me alegro que nuestro Señor
@@ -6796,6 +6905,7 @@ gloria inmortal allá tendré con Jesús.
 
 @himno 200 | MAESTRO, SE ENCRESPAN LAS AGUAS
 @traductor Vicente Mendoza
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Maestro, se encrespan las aguas
@@ -6872,6 +6982,7 @@ y nuestras voces lleguen a la eternal mansión.
 
 @himno 202 | ¡OH CRISTO MÍO!
 @traductor Isabel P. Balderas
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 ¡Oh, Cristo mío! Eres Tú mi amigo fiel,
@@ -6901,6 +7012,7 @@ y en mansión de gloria siempre moraré.
 
 @himno 203 | MI CRUZ NO SERÁ MÁS PESADA
 @autor Abraham Fernández
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Mi cruz no será más pesada
@@ -6931,6 +7043,7 @@ el palacio de mi Dios.
 
 @himno 204 | ¡OH, CUÁN DULCE ES FIAR EN CRISTO!
 @traductor Vicente Mendoza
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 ¡Oh, cuán dulce es fiar en Cristo
@@ -6966,6 +7079,7 @@ protección me dé tu amor.
 
 @himno 205 | VINE A CRISTO JESÚS Y ENCONTRÉ
 @autor Speros D. Athans
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Vine a Cristo Jesús y encontré
@@ -7001,6 +7115,7 @@ tengo dulce paz.
 
 @himno 206 | HAY UN PASTOR QUE A LOS SUYOS AMÓ
 @autor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Hay un Pastor que a los suyos amó
@@ -7107,6 +7222,7 @@ y seguro destino, alma, tienes allí.
 
 @himno 209 | LEJOS DE MI PADRE DIOS
 @autor Fanny J. Crosby
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Lejos de mi Padre Dios
@@ -7142,6 +7258,7 @@ vida de Ti traiga.
 
 @himno 210 | ¿CÓMO PODRÉ ESTAR TRISTE?
 @traductor Vicente Mendoza
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 ¿Cómo podré estar triste?
@@ -7183,6 +7300,7 @@ me da seguridad::
 
 @himno 211 | ES JESÚS EL MEJOR AMIGO
 @autor Peter P. Bilhorn
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Es Jesús el mejor amigo,
@@ -7222,6 +7340,7 @@ en presencia del Señor.
 
 @himno 212 | EN JESUCRISTO MÁRTIR DE PAZ
 @traductor E. A. Monfortt Díaz
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 En Jesucristo mártir de paz,
@@ -7251,6 +7370,7 @@ gracia divina, santo poder”
 
 @himno 213 | CUANDO COMBATIDO POR LA ADVERSIDAD
 @traductor Johnson Oatman Jr.
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Cuando combatido por la adversidad
@@ -7356,6 +7476,7 @@ tu bondad ensalzaré.
 
 @himno 216 | HAY QUIEN VELE MIS PISADAS
 @autor Juan N. de los Santos
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Hay quien vele mis pisadas
@@ -7397,6 +7518,7 @@ suyo soy y mío es Él.
 
 @himno 217 | YO CONFÍO EN JESÚS
 @referencia En Estrella de Belén
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Yo confío en Jesús y ya salvo soy;
@@ -7420,6 +7542,7 @@ mi completa redención, mi gloriosa luz.
 
 @himno 218 | YO SÉ QUE EL PADRE CELESTIAL
 @traductor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Yo sé que el Padre Celestial
@@ -7494,6 +7617,7 @@ tenme siempre junto a Ti.
 
 @himno 220 | MÁS CERCA CADA DÍA
 @autor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Más cerca cada día
@@ -7595,6 +7719,7 @@ tu Piloto siempre soy!”
 
 @himno 223 | ALIVIEMOS TODO AFÁN
 @autor Severa Euresti
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Aliviemos todo afán,
@@ -7630,6 +7755,7 @@ Haz que brille de Jesús dulce amor.
 
 @himno 224 | ¡CRISTO ESTÁ CONMIGO!
 @traductor Enrique Turral
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 ¡Cristo está conmigo
@@ -7711,6 +7837,7 @@ yo nunca, no, nunca la puedo olvidar”.
 
 @himno 226 | EN LOS DÍAS DE PRUEBA
 @autor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 En los días de prueba y de lucha cruel
@@ -7839,6 +7966,7 @@ para servirte al despertar, mi Dueño.
 
 @himno 230 | DE HABERME REVELADO
 @traductor Thomas M. Westrup
+@secuencia 1 2 3 2 4 2 5 2 6 2
 
 @estrofa 1
 De haberme revelado
@@ -7909,6 +8037,7 @@ en la gloria dando loor.
 
 @himno 232 | ARROLLADAS LAS NEBLINAS
 @traductor Thomas M. Westrup
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Arrolladas las neblinas
@@ -7952,6 +8081,7 @@ gozaremos claridad.
 
 @himno 233 | LA GLORIA DE CRISTO EL SEÑOR
 @traductor Vicente Mendoza
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 La gloria de Cristo el Señor cantaré,
@@ -7987,6 +8117,7 @@ con todos sus dones de amor.
 
 @himno 234 | EN LAS OLAS INMENSAS
 @autor M. Lechuga
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 En las olas inmensas
@@ -8031,6 +8162,7 @@ de dicha y bien.
 
 @himno 235 | ¿QUIÉN SERÁ MI FIADOR?
 @autor E. B. Vargas
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 ¿Quién será mi fiador?
@@ -8081,6 +8213,7 @@ y exclamar con amor:
 
 @himno 236 | SI EN TU SENDA LAS NUBES
 @traductor Vicente Mendoza
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Si en tu senda las nubes agolparse ves,
@@ -8113,6 +8246,7 @@ trae encantos la vida, si hay valor y fe.
 
 @himno 237 | YENDO CON JESÚS
 @traductor Abraham Fernández
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Yendo con Jesús a donde quiera iré
@@ -8175,6 +8309,7 @@ y envías tu favor.
 
 @himno 239 | SIN TEMOR CAMINAREMOS
 @traductor Gregorio R. de la Vega
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Sin temor caminaremos
@@ -8219,6 +8354,7 @@ yendo de Él en pos.
 
 @himno 240 | ES LA PAZ DE JESUCRISTO
 @autor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Es la paz de Jesucristo
@@ -8248,6 +8384,7 @@ en perfecta comunión.
 
 @himno 241 | EN CRISTO, FELIZ ES MI ALMA
 @traductor Epigmenio Velasco
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 En Cristo, feliz es mi alma,
@@ -8282,6 +8419,7 @@ ser quiero hasta el día final.
 
 @himno 242 | TRAS LA TORMENTA EL ARCO IRIS
 @traductor Ernesto Barocio
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Tras la tormenta, el arco iris
@@ -8311,6 +8449,7 @@ Jesús nos ha de trasladar.
 
 @himno 243 | ME GUÍA ÉL
 @traductor Epigmenio Velasco
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Me guía Él, con cuanto amor
@@ -8346,6 +8485,7 @@ pues me guiará mi buen Pastor.
 
 @himno 244 | CRISTO ME AYUDA POR ÉL A VIVIR
 @traductor Modesto González
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Cristo me ayuda por Él a vivir,
@@ -8578,6 +8718,7 @@ pues basta para mí.
 
 @himno 251 | ANDUVE LEJOS DE MI DIOS
 @autor Abraham Fernández
+@secuencia 1 2 3 2 4 2 5 2 6 2
 
 @estrofa 1
 Anduve lejos de mi Dios,
@@ -8677,6 +8818,7 @@ tu nombre es infinito amor.
 
 @himno 254 | ALGUIEN DEL PADRE EL HOGAR DEJÓ
 @autor Vicente Mendoza
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Alguien del Padre el hogar dejó,
@@ -8712,6 +8854,7 @@ alguien con Cristo podrá reinar;
 
 @himno 255 | EL HOGAR DEL PADRE DEJÓ UNA VEZ
 @autor Guillermina Morales F
+@secuencia 1 2 3 2
 
 @estrofa 1
 El hogar del Padre dejó una vez,
@@ -8848,6 +8991,7 @@ Tú puedes darme todo,
 
 @himno 259 | FELIZ MOMENTO EN QUE ESCOGÍ
 @traductor Thomas M. Westrup
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Feliz momento en que escogí
@@ -8879,6 +9023,7 @@ y parte en superior festín.
 
 @himno 260 | TUYO SOY, JESÚS
 @traductor Thomas M. Westrup
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Tuyo soy, Jesús, ya escuché la voz,
@@ -8959,6 +9104,7 @@ mi Amigo y Salvador.
 
 @himno 262 | BUEN SALVADOR, A TI YO ACUDO
 @autor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Buen Salvador, a Ti yo acudo,
@@ -8988,6 +9134,7 @@ eres mi Rey, mi salvación
 
 @himno 263 | PUEDO OÍR TU VOZ LLAMANDO
 @traductor Sra. F. F. D.
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 :::Puedo oír tu voz llamando:::
@@ -9013,6 +9160,7 @@ y por siempre Tú me guiarás.
 
 @himno 264 | VIVIR POR CRISTO
 @traductor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Vivir por Cristo en pureza y verdad,
@@ -9097,6 +9245,7 @@ más ansia del cielo, más gozo allí.
 
 @himno 267 | ¡TE QUIERO, MI SEÑOR!
 @autor J. C. Hill
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 ¡Te quiero, mi Señor! Habitas en mí,
@@ -9123,6 +9272,7 @@ concédeme valor y protección.
 
 @himno 268 | UNA ES, SEÑOR, MI PETICIÓN
 @autor Eliza Pérez
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Una es, Señor, mi petición,
@@ -9187,6 +9337,7 @@ y el mundo a Cristo pueda en mí ver.
 
 @himno 270 | DEJO EL MUNDO Y SIGO A CRISTO
 @autor Vicente Mendoza
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Dejo el mundo y sigo a Cristo
@@ -9222,6 +9373,7 @@ y después iré a mirarle
 
 @himno 271 | QUE MI VIDA ENTERA ESTÉ
 @traductor Vicente Mendoza
+@secuencia 1 2 3 2 4 2 5 2 6 2
 
 @estrofa 1
 Que mi vida entera esté
@@ -9263,6 +9415,7 @@ y tu trono en él tendrás.
 
 @himno 272 | MI ESPÍRITU, ALMA Y CUERPO
 @autor H. C. E
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Mi espíritu, alma y cuerpo,
@@ -9292,6 +9445,7 @@ de Ti la santa unción.
 
 @himno 273 | TENTADO, NO CEDAS
 @traductor Thomas M. Westrup
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Tentado, no cedas, ceder es pecar,
@@ -9321,6 +9475,7 @@ corona te espera y vas a vencer.
 
 @himno 274 | LA SENDA ANCHA DEJARÉ
 @autor H. C. Ball
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 La senda ancha dejaré,
@@ -9350,6 +9505,7 @@ la hermosa tierra más allá?
 
 @himno 275 | ¡OH, JESÚS, SEÑOR DIVINO!
 @autor Estrella de Belén
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 ¡Oh, Jesús, Señor divino!
@@ -9391,6 +9547,7 @@ viviré en tu clara luz.
 
 @himno 276 | YO QUIERO SER CUAL MI JESÚS
 @traductor Vicente Mendoza
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Yo quiero ser cual mi Jesús,
@@ -9420,6 +9577,7 @@ lo que hizo en mí su amor.
 
 @himno 277 | SALVADOR, A TI ME RINDO
 @traductor A. R. Salas
+@secuencia 1 2 3 2 4 2 5 2 6 2
 
 @estrofa 1
 Salvador, a Ti me rindo,
@@ -9461,6 +9619,7 @@ y su amor, mi amor será.
 
 @himno 278 | ¿QUÉ ES LO QUE QUIERE EL SEÑOR DE MÍ?
 @autor Guillermina Morales F
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 ¿Qué es lo que quiere el Señor de mí?
@@ -9525,6 +9684,7 @@ sin cuitas descansar y hacer tu voluntad.
 
 @himno 280 | YO QUIERO TRABAJAR POR EL SEÑOR
 @traductor Pedro Grado
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Yo quiero trabajar por el Señor,
@@ -9587,6 +9747,7 @@ vida, confianza, amor, mi eterna paz.
 
 @himno 282 | CUAL MI MAESTRO
 @traductor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Cual mi Maestro anhelo siempre ser,
@@ -9616,6 +9777,7 @@ para el perdido su santa compasión.
 
 @himno 283 | ¿QUÉ LE DARÁS A CRISTO?
 @traductor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 ¿Qué le darás a Cristo
@@ -9650,6 +9812,7 @@ en fiel consagración.
 
 @himno 284 | MUCHOS QUE VIVEN EN TU DERREDOR
 @traductor J. F. Swanson
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Muchos que viven en tu derredor
@@ -9681,6 +9844,7 @@ pronto se rindan a Él.
 
 @himno 285 | ES PROMESA DE DIOS
 @traductor Thomas M. Westrup
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Es promesa de Dios a los fieles salvar,
@@ -9712,6 +9876,7 @@ con millares de salvos feliz cantaré.
 
 @himno 286 | DIOS OS GUARDE EN SU SANTO AMOR
 @traductor P. Aguirre de Barrera
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Dios os guarde en su santo amor
@@ -9747,6 +9912,7 @@ a fundar su reino en esplendor.
 
 @himno 287 | JAMÁS PODRÉ YO COMPRENDER
 @autor Gregorio R. de la Vega
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Jamás podré yo comprender
@@ -9782,6 +9948,7 @@ y Él muy bien sabe por qué.
 
 @himno 288 | PLACER VERDADERO
 @traductor Ernesto Barocio
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Placer verdadero es servir al Señor;
@@ -9811,6 +9978,7 @@ mas se que su gracia no me ha de faltar.
 
 @himno 289 | JESÚS ES EL CAUDILLO
 @autor Vicente Mendoza
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Jesús es el Caudillo
@@ -9862,6 +10030,7 @@ se rinda a su poder.
 
 @himno 290 | LAS HUESTES DEL REY
 @autor Guillermina Morales
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Las huestes del Rey, las huestes del Rey
@@ -9938,6 +10107,7 @@ no se avergüence, no, jamás de mí.
 
 @himno 292 | CON GRAN GOZO Y PLACER
 @autor Enrique S. Turral
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Con gran gozo y placer
@@ -10081,6 +10251,7 @@ a su amparo y así vencer.
 
 @himno 296 | HOGAR DE MIS RECUERDOS
 @autor Sebastián Cruellas
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Hogar de mis recuerdos,
@@ -10182,6 +10353,7 @@ en tu presencia por siempre, amén. Amén.
 
 @himno 299 | ANTE EL TRONO DE TU GRACIA
 @autor E. P. Muñoz
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Ante el trono de tu gracia
@@ -10254,6 +10426,7 @@ la eterna salvación. Amén.
 
 @himno 301 | HOY TE ALABAMOS DIOS DE BONDAD
 @autor Isabel P. Balderas
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Hoy te alabamos, Dios de bondad
@@ -10295,6 +10468,7 @@ en derredor de este suelo.
 
 @himno 302 | ALZARÉ CON ALEGRÍA
 @autor Anónimo
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Alzaré con alegría
@@ -10327,6 +10501,7 @@ como discípulo fiel.
 
 @himno 303 | ALGUNA VEZ YA NO ESTARÉ
 @traductor Tomás García
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Alguna vez ya no estaré
@@ -10362,6 +10537,7 @@ y mi alma a Él con gozo irá.
 
 @himno 304 | TAL VEZ EN AÑOS QUE VENDRÁN
 @traductor Modesto González
+@secuencia 1 2 3 2 4 2 5 2 6 2
 
 @estrofa 1
 Tal vez en años que vendrán
@@ -10440,6 +10616,7 @@ la eternidad no espanta ya.
 
 @himno 306 | LLEGAREMOS AL HOGAR
 @traductor Vicente Mendoza
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Llegaremos al hogar
@@ -10480,6 +10657,7 @@ nunca “adiós” les diréis!
 
 @himno 307 | AL PENSAR EN EL FIN DE ESTA VIDA
 @autor Gumersindo Balderas
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Al pensar en el fin de esta vida fugaz,
@@ -10511,6 +10689,7 @@ y estaré con Jesús mi Señor.
 
 @himno 308 | VOY AL CIELO, SOY PEREGRINO
 @autor M. S. B. D. Shindler
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Voy al cielo, soy peregrino,
@@ -10538,6 +10717,7 @@ yo gozaré siempre la ventura
 
 @himno 309 | MI OCASO EN EL MUNDO
 @traductor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Mi ocaso en el mundo por fin llegará
@@ -10684,6 +10864,7 @@ para pasar la eternidad.
 
 @himno 313 | EN PRESENCIA ESTAR DE CRISTO
 @traductor Vicente Mendoza
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 En presencia estar de Cristo,
@@ -10719,6 +10900,7 @@ nuestras almas redimir.
 
 @himno 314 | YO ESPERO LA MAÑANA
 @traductor Pedro Grado
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Yo espero la mañana
@@ -10794,6 +10976,7 @@ arpas, dad la bienvenida:
 
 @himno 316 | DE CELESTE PAÍS HE LEÍDO
 @autor G. F. Presbrey
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 De celeste país he leído,
@@ -10845,6 +11028,7 @@ no se ha dicho aún la mitad.
 
 @himno 317 | AL BELLO HOGAR, ALLÍ A MORAR
 @autor Thomas M. Westrup
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Al bello hogar, allí a morar
@@ -10872,6 +11056,7 @@ seguid la vía estrecha.
 
 @himno 318 | HAY UN MUNDO FELIZ MÁS ALLÁ
 @autor Henry G. Jackson
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Hay un mundo feliz más allá,
@@ -10959,6 +11144,7 @@ pues el hallarnos allí, ¿qué será?
 
 @himno 321 | NO HAY DECEPCIÓN EN EL CIELO
 @autor E. B. Vargas
+@secuencia 1 2 3 2
 
 @estrofa 1
 No hay decepción en el cielo,
@@ -11017,6 +11203,7 @@ con calma y valor al cielo voy
 
 @himno 323 | EN LA CÉLICA MORADA
 @traductor Thomas M. Westrup
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 En la célica morada,
@@ -11087,6 +11274,7 @@ Roca de la eternidad.
 
 @himno 325 | CUANDO LA TROMPETA SUENE
 @traductor J. J. Mercado
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Cuando la trompeta suene
@@ -11122,6 +11310,7 @@ y que sea pasada lista allí he de estar.
 
 @himno 326 | AL SEPULCRO BAJARÉ
 @traductor Mt. Blanc
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Al sepulcro bajaré
@@ -11149,6 +11338,7 @@ tus victorias ¿cuáles son?
 
 @himno 327 | EN LA MANSIÓN DO CRISTO ESTÁ
 @autor E. Rodríguez
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 En la mansión do Cristo está,
@@ -11184,6 +11374,7 @@ por toda la eternidad.
 
 @himno 328 | SIN CESAR SIEMPRE PIENSO
 @autor Gumersindo Balderas
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Sin cesar siempre pienso
@@ -11249,6 +11440,7 @@ alcance paz y salvación.
 
 @himno 330 | EN LA TIERRA SOY UN PEREGRINO
 @autor Vicente Mendoza
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 En la tierra soy un peregrino
@@ -11284,6 +11476,7 @@ voy a estar con quien murió por mí.
 
 @himno 331 | ¿NOS VEREMOS EN EL RÍO?
 @autor R. Lowry
+@secuencia 1 2 3 2 4 2 5 2 6 2 7 2
 
 @estrofa 1
 ¿Nos veremos en el río
@@ -11331,6 +11524,7 @@ alabando al Dios de amor.
 
 @himno 332 | CUANDO MIS LUCHAS TERMINEN AQUÍ
 @traductor Vicente Mendoza
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Cuando mis luchas terminen aquí
@@ -11424,6 +11618,7 @@ como en el puerto de la salvación.
 
 @himno 335 | ¡OH QUÉ DULCE ME ES MEDITAR!
 @autor Gregorio R. de la Vega
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 ¡Oh qué dulce me es meditar
@@ -11459,6 +11654,7 @@ en tu reino de paz y de amor!
 
 @himno 336 | ALLÁ LA PUERTA FRANCA ESTÁ
 @traductor Ramón Bon
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Allá la puerta franca está,
@@ -11488,6 +11684,7 @@ el premio de la cruz está,
 
 @himno 337 | ¿DÓNDE LA LUZ FULGURA?
 @traductor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 ¿Dónde la luz fulgura?
@@ -11560,6 +11757,7 @@ pues que resuene la santa canción:
 
 @himno 339 | ¿ES TU VIDA CORRIENTE DE GRACIA?
 @traductor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 ¿Es tu vida corriente de gracia?
@@ -11595,6 +11793,7 @@ cual ofrenda preciada en su altar.
 
 @himno 340 | NO TE DÉ TEMOR HABLAR POR CRISTO
 @traductor Thomas M. Westrup
+@secuencia 1 2 3 2 4 2 5 2 6 2
 
 @estrofa 1
 No te dé temor hablar por Cristo,
@@ -11673,6 +11872,7 @@ las coronas a sus pies yo llevaré.
 
 @himno 342 | ¡VE, VE, OH SIÓN!
 @traductor María A. Thompson
+@secuencia 1 2 3 2 4 2 5 2 6 2
 
 @estrofa 1
 ¡Ve, ve, oh Sión! Tu gran destino cumple;
@@ -11714,6 +11914,7 @@ que cuanto gastes Cristo pagará.
 
 @himno 343 | ¿QUÉ DIRÁS AL SABER...?
 @autor Anónimo
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 ¿Qué dirás al saber que tu amigo más fiel,
@@ -11743,6 +11944,7 @@ Que no tengas que oír a ninguno decir:
 
 @himno 344 | SEMBRARÉ LA SIMIENTE PRECIOSA
 @autor Abraham Fernández
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Sembraré la simiente preciosa
@@ -11807,6 +12009,7 @@ al benigno Salvador.
 
 @himno 346 | EN LA MONTAÑA PODRÁ NO SER
 @traductor Vicente Mendoza
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 En la montaña podrá no ser,
@@ -11848,6 +12051,7 @@ lo que quieras que sea, seré.
 
 @himno 347 | LA NAVE EVANGELISTA
 @autor Anónimo
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 La nave evangelista boga, boga;
@@ -11931,6 +12135,7 @@ dicha perenne podrá gozar.
 
 @himno 349 | DESPLIEGUE EL CRISTIANO
 @traductor Juan B. Cabrera
+@secuencia 1 2 3 2 4 2 5 2 6 2
 
 @estrofa 1
 Despliegue el cristiano su santa bandera,
@@ -11973,6 +12178,7 @@ que lucha a su lado el divino Emmanuel.
 
 @himno 350 | ¡TRABAJAD! ¡TRABAJAD!
 @traductor Thomas M. Westrup
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 ¡Trabajad! ¡Trabajad! Somos siervos de Dios;
@@ -12002,6 +12208,7 @@ y decid que de balde redime su amor.
 
 @himno 351 | CRISTO ESTÁ BUSCANDO OBREROS
 @traductor Vicente Mendoza
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Cristo está buscando obreros hoy
@@ -12037,6 +12244,7 @@ de Cristo vives ya!
 
 @himno 352 | SOMOS OBREROS DEL SEÑOR
 @autor Minnie U. Puré
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Somos obreros del Señor,
@@ -12081,6 +12289,7 @@ que Jesucristo hoy te da.
 
 @himno 353 | SIEMPRE VENCIENDO
 @autor Vicente Mendoza
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Siempre venciendo, siempre triunfando,
@@ -12122,6 +12331,7 @@ toda la paz que hay en Ti.
 
 @himno 354 | ¡A COMBATIR! RESUENA LA GUERRERA VOZ
 @traductor Enrique S. Turral
+@secuencia 1 2 3 2
 
 @estrofa 1
 ¡A combatir!, resuena la guerrera voz,
@@ -12184,6 +12394,7 @@ entre un sonoro “Amén”.
 
 @himno 356 | CUAL CRISTO VINO A MINISTRAR
 @autor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Cual Cristo vino a ministrar
@@ -12217,6 +12428,7 @@ tenemos que seguir.
 
 @himno 357 | SOY PEREGRINO AQUÍ
 @traductor Vicente Mendoza
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Soy peregrino aquí, en tierra extraña estoy;
@@ -12245,6 +12457,7 @@ eternamente morará.
 @fin
 
 @himno 358 | SALVO NAVEGO EN LA NAVE “SALUD”
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 ¡Salvo navego en la nave “Salud”
@@ -12274,6 +12487,7 @@ pronto, muy pronto llegaré a Canaán:
 
 @himno 359 | AMA A TUS PRÓJIMOS
 @traductor P. H. Goldsmith
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Ama a tus prójimos, piensa en sus almas
@@ -12307,6 +12521,7 @@ con Él disfrutarás la eternidad.
 
 @himno 360 | SIERVOS DE JESÚS
 @autor William F. Sherwin
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Siervos de Jesús, hombres de verdad,
@@ -12342,6 +12557,7 @@ magno galardón del Redentor.
 
 @himno 361 | CUAL PENDÓN HERMOSO
 @traductor Enrique S. Turral
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Cual pendón hermoso despleguemos hoy
@@ -12377,6 +12593,7 @@ de amor y gratitud.
 
 @himno 362 | LA PALABRA HOY SEMBRADA
 @autor Merrill N. Hutchinson
+@secuencia 1 2 3 2 4 2 5 2 6 2
 
 @estrofa 1
 La palabra hoy sembrada
@@ -12416,6 +12633,7 @@ en la célica mansión.
 
 @himno 363 | OÍD, OÍD LO QUE NOS MANDA
 @autor Fanny J. Crosby
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Oíd, oíd lo que nos manda el Salvador:
@@ -12480,6 +12698,7 @@ en todas las naciones según su voluntad.
 
 @himno 365 | EL MUNDO PARA CRISTO
 @traductor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 “El mundo para Cristo”, glorioso lema es
@@ -12507,6 +12726,7 @@ y Cristo ocupe el trono de cada corazón.
 
 @himno 366 | TOCAD TROMPETA YA
 @traductor G. H. Rule
+@secuencia 1 2 3 2 4 2 5 2 6 2
 
 @estrofa 1
 Tocad trompeta ya, alegres en Sión,
@@ -12537,6 +12757,7 @@ es tarde, procurad que vuelvan a su faz.
 
 @himno 367 | NUESTRA ENSEÑA ENHESTEMOS
 @autor Evangelina Amador
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Nuestra enseña enhestemos
@@ -12570,6 +12791,7 @@ Cristo el triunfo nos dará.
 
 @himno 368 | SIEMBRA QUE HICIMOS
 @autor Thomas M. Westrup
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Siembra que hicimos del alba al nacer,
@@ -12602,6 +12824,7 @@ siega gozosa y corona del fiel.	¡Ay!
 
 @himno 369 | ESCUCHÉ TU VOZ, OH CRISTO
 @autor E. B. Vargas
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Escuché tu voz, oh Cristo,
@@ -12637,6 +12860,7 @@ y mi todo a Ti consagro:
 
 @himno 370 | MENSAJEROS DEL MAESTRO
 @traductor Vicente Mendoza
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Mensajeros del Maestro
@@ -12672,6 +12896,7 @@ buenas nuevas proclamad.
 
 @himno 371 | SOMOS ALIADOS DE LAS HUESTES
 @traductor Vicente Mendoza
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Somos aliados de las huestes de Jesús,
@@ -12746,6 +12971,7 @@ la Iglesia os saluda con beso de paz.
 
 @himno 373 | ¿QUIÉN A CRISTO QUIERE?
 @traductor J. S. Paz
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 ¿Quién a Cristo quiere de hoy en más seguir,
@@ -12777,6 +13003,7 @@ y gozando siempre de su bendición?
 
 @himno 374 | ¿CÓMO HABRÉ DE PRESENTARME?
 @autor Abraham Fernández
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 ¿Cómo habré de presentarme
@@ -12812,6 +13039,7 @@ mi barquilla bogará.
 
 @himno 375 | SI POR CRISTO DE TUS CULPAS
 @autor E. B. Vargas
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Si por Cristo de tus culpas
@@ -12848,6 +13076,7 @@ dilo a todos por doquier.
 
 @himno 376 | CANSADO Y TRISTE A CRISTO YO ACUDÍ
 @traductor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Cansado y triste a Cristo yo acudí,
@@ -12918,6 +13147,7 @@ seguros de vencer.
 
 @himno 378 | OIGO LA VOZ DEL BUEN PASTOR
 @autor Pedro Grado
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Oigo la voz del buen Pastor
@@ -12947,6 +13177,7 @@ trae mis ovejas al redil”.
 
 @himno 379 | ERES NÁUFRAGO PERDIDO
 @autor E. B. Vargas
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Eres náufrago perdido
@@ -12976,6 +13207,7 @@ si con bien quieres llegar.
 
 @himno 380 | LOS HIJOS DEL REINO
 @autor Thomas M. Westrup
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Los hijos del reino preséntanse ya
@@ -13196,6 +13428,7 @@ haz morada ahora en mí.
 
 @himno 386 | ¿SABES DÓNDE HAY UNA FUENTE?
 @autor Isabel Lawrence
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 ¿Sabes dónde hay una fuente
@@ -13247,6 +13480,7 @@ de tus culpas el perdón.
 
 @himno 387 | GRACIAS SEAN DADAS AL BUEN SALVADOR
 @autor Anónimo
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Gracias sean dadas al buen Salvador,
@@ -13318,6 +13552,7 @@ pasa al banquete, o luego clamarás:
 
 @himno 389 | MIENTRAS ORO Y MIENTRAS RUEGO
 @traductor Speros D. Athans
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Mientras oro y mientras ruego,
@@ -13351,6 +13586,7 @@ recibirte con amor.
 
 @himno 390 | SI ESTÁS TÚ TRISTE
 @autor Modesto González
+@secuencia 1 2 3 2 4 2 5 2 6 2
 
 @estrofa 1
 Si estás tú triste, débil, angustiado;
@@ -13392,6 +13628,7 @@ no le desprecies, óyele, Él insiste:
 
 @himno 391 | EL MUNDO PERDIDO
 @traductor Henry C. Thompson
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 El mundo perdido en pecado se vio;
@@ -13427,6 +13664,7 @@ La luz de su rostro lo iluminará,
 
 @himno 392 | ¡QUÉ SUBLIME SON!
 @traductor Severa Euresti
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 ¡Qué sublime son se oye en un cantar!
@@ -13501,6 +13739,7 @@ y os reserva otra mejor.
 
 @himno 394 | CON VOZ BENIGNA TE LLAMA JESÚS
 @traductor Thomas M. Westrup
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Con voz benigna te llama Jesús
@@ -13528,6 +13767,7 @@ tu tentación, tu dolor.
 
 @himno 395 | A JESUCRISTO VEN AHORA
 @autor Abraham Fernández
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 A Jesucristo ven ahora
@@ -13598,6 +13838,7 @@ por siempre viviré.
 
 @himno 397 | ¿QUIERES SER SALVO DE TODA MALDAD?
 @traductor D. A. Mata
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 ¿Quieres ser salvo de toda maldad?
@@ -13662,6 +13903,7 @@ oye sí; ven a mí”.
 
 @himno 399 | UN HOMBRE LLEGOSE DE NOCHE...
 @traductor J. Cliford
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Un hombre llegóse de noche a Jesús,
@@ -13697,6 +13939,7 @@ hoy este mensaje, pues debes creer:
 
 @himno 400 | ¿QUIERES HOY VENIR A CRISTO?
 @autor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 ¿Quieres hoy venir a Cristo,
@@ -13742,6 +13985,7 @@ cuando nadie puede obrar.
 
 @himno 401 | FIEL HUÉSPED A TU PUERTA ESTÁ
 @autor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Fiel Huésped a tu puerta está;
@@ -13783,6 +14027,7 @@ no llamará jamás.
 
 @himno 402 | CUAL NOCTURNO Y DULCE SON
 @autor G. M. Bills
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Cual nocturno y dulce son
@@ -13824,6 +14069,7 @@ que con fiel solicitud
 
 @himno 403 | A JESUCRISTO VEN SIN TARDAR
 @traductor Juan B. Cabrera
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 A Jesucristo ven sin tardar
@@ -13853,6 +14099,7 @@ no te detengas, “Ven”.
 
 @himno 404 | AL QUE EN BUSCA DE LA LUZ
 @autor Edman Neumeister
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Al que en busca de la luz
@@ -13888,6 +14135,7 @@ vida que Él te hará vivir.
 
 @himno 405 | PECADOR VEN AL DULCE JESÚS
 @autor Pedro Grado
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Pecador, ven al dulce Jesús
@@ -13984,6 +14232,7 @@ vida eterna así tendrás”,
 
 @himno 408 | TU CORAZÓN PIDE EL DIOS DE BONDAD
 @autor Vicente Mendoza
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Tu corazón pide el Dios de bondad,
@@ -14013,6 +14262,7 @@ rinde al Espíritu tu corazón.
 
 @himno 409 | HE HALLADO EN CRISTO
 @autor Abraham Fernández
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 He hallado en Cristo plena salvación
@@ -14106,6 +14356,7 @@ pues Tú me dices: “Ven a mí”.
 
 @himno 412 | VENID A MÍ LOS TRISTES
 @autor Fanny J. Crosby
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Venid a mí los tristes,
@@ -14164,6 +14415,7 @@ en la presencia del justo Juez,
 
 @himno 414 | SEGURO SE HALLA EL APRISCO
 @autor E. B. Vargas
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Seguro se halla el aprisco,
@@ -14205,6 +14457,7 @@ y de nuevo la vuelve al hogar.
 
 @himno 415 | SI HAS ESCUCHADO EL MENSAJE
 @autor Guillermina Morales F
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Si has escuchado el mensaje de amor
@@ -14234,6 +14487,7 @@ y en Él hallarás al Maestro y Señor.
 
 @himno 416 | ¡OH!, ESCUCHAD LA DULCE HISTORIA
 @autor Lorenzo P. Van Slyke
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 ¡Oh!, escuchad la dulce historia
@@ -14243,11 +14497,11 @@ para darnos salvación.
 
 @coro
 ¿Quién nos ganó la salvación?
-(¿quién sino Cristo en la cruz?)
+[[respuesta|(¿quién sino Cristo en la cruz?)]]
 su sangre dio
-(en expiación)
+[[respuesta|(en expiación)]]
 el que es la Luz
-(murió en la cruz)
+[[respuesta|(murió en la cruz)]]
 por darnos vida eterna
 
 @estrofa 2
@@ -14266,6 +14520,7 @@ aceptad al Salvador.
 
 @himno 417 | ¿QUÉ VAS A HACER HOY CON CRISTO?
 @autor Vicente Mendoza
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 ¿Qué vas a hacer hoy con Cristo?
@@ -14345,6 +14600,7 @@ su espíritu de amor con tu pecar.
 
 @himno 420 | REGRESA, REGRESA
 @traductor Juan B. Cabrera
+@secuencia 1 2 3 2 4 2 5 2 6 2
 
 @estrofa 1
 Regresa, regresa tranquilo al hogar,
@@ -14400,6 +14656,7 @@ y perdido te hallarás. ¡ábrele!
 
 @himno 422 | ¿QUÉ VAS A HACER CON AQUEL?
 @autor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 ¿Qué vas a hacer con Aquel que murió?
@@ -14427,6 +14684,7 @@ con Aquel que por ti murió?
 
 @himno 423 | PECADOR QUE EN EL MUNDO ERRANTE
 @autor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Pecador que en el mundo errante
@@ -14491,6 +14749,7 @@ al eterno placer.
 
 @himno 425 | ACUDID A BEBER
 @autor Anónimo
+@secuencia 1 2 1 3 1 4 1 5 1 6 1
 
 @coro
 Acudid a beber en la fuente del amor,
@@ -14560,6 +14819,7 @@ hallarás perdón y amor”.
 
 @himno 427 | ¡EN JESÚS MIL PROEZAS HAREMOS!
 @autor Gregorio R. de la Vega
+@secuencia 1 2 3 2 4 2 5 2 6 2
 
 @estrofa 1
 ¡En Jesús, mil proezas haremos!
@@ -14602,6 +14862,7 @@ vamos todos, luchemos con fe.
 @subseccion 2 | HIMNO OFICIAL DE LA USSFINPCM
 
 @himno 428 a | MUJERES, SIERVAS DEL MAESTRO
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Mujeres, siervas del Maestro,
@@ -14645,6 +14906,7 @@ de Jesús, México será.
 
 @himno 428 b | MUJERES DE LA VIÑA
 @autor Obed Padilla N
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Mujeres de la Viña,
@@ -14698,6 +14960,7 @@ será nuestra nación.
 
 @himno 429 a | MUJERES MEXICANAS
 @autor Luz M. de Pérez
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Mujeres mexicanas,
@@ -14741,6 +15004,7 @@ con santa bendición.
 @himno 429 b | UNIDAS, MUJERES MEXICANAS
 @autor Enith Reyes Güido
 @autor Eduardo Novelo Gallegos
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Unidas, mujeres mexicanas
@@ -14770,6 +15034,7 @@ fuerza nos dará y valor.
 
 @himno 429 c | UNIDAS, SIRVIENDO AL SEÑOR
 @autor Moisés Padilla López
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Mujeres unidas sirvamos a Dios.
@@ -14801,6 +15066,7 @@ y prestas llevemos su gran salvación.
 
 @himno 430 | sociedades de esfuerzo cristiano
 @autor Miguel Magdaleno
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Sociedades de Esfuerzo Cristiano
@@ -14832,6 +15098,7 @@ con sus galas brillantes ciñó.
 
 @himno 431 | JESÚS TE NECESITA
 @autor Vicente Mendoza
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Jesús te necesita,
@@ -14883,6 +15150,7 @@ que va contigo Dios.
 
 @himno 432 | DA LO MEJOR AL MAESTRO
 @autor Ernesto Barocio
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 ¡Da lo mejor al Maestro!
@@ -14924,6 +15192,7 @@ que ama consuela y ayuda.
 
 @himno 433 | ES EL TIEMPO DE LA SIEGA
 @autor Charles H. Gabriel
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Es el tiempo de la siega y tú sin vacilar,
@@ -14962,6 +15231,7 @@ joven, joven, ven, trabaja ya.
 
 @himno 434 | ¡OH! JÓVENES VENID
 @traductor Juan B. Cabrera
+@secuencia 1 2 3 2 4 2 5 2 6 2
 
 @estrofa 1
 ¡Oh! Jóvenes venid, su brillante pabellón
@@ -15006,6 +15276,7 @@ con Jesús conquistaremos inmortal laurel.
 
 @himno 435 | A JESUCRISTO QUIERO LLEGARME
 @autor Anónimo
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 A Jesucristo quiero llegarme;
@@ -15093,6 +15364,7 @@ de su ojo paternal.
 
 @himno 438 | DEL TRONO SANTO EN DERREDOR
 @traductor A. H. Sheperd
+@secuencia 1 2 3 2 4 2 5 2 6 2
 
 @estrofa 1
 Del trono santo en derredor
@@ -15132,6 +15404,7 @@ eternamente así. Cantan:
 
 @himno 439 | JESUCRISTO HA VENIDO
 @autor William O. Cushing
+@secuencia 1 2 3 2 4 2 5 2 6 2
 
 @estrofa 1
 Jesucristo ha venido
@@ -15394,6 +15667,7 @@ gracias al Padre Dios, gracias al Salvador,
 
 @himno 450 | ¿QUÉ NOS DICE EL RUBIO TRIGO?
 @autor Severa Euresti
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 ¿Qué nos dice el rubio trigo
@@ -15437,6 +15711,7 @@ me da su luz y su poder:: Amén.
 
 @himno 452 | ESTOY PRESTO
 @autor Ernesto Barocio
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Estoy presto, estoy presto,
@@ -15507,6 +15782,7 @@ a su resurrección.
 
 @himno 454 | CANTE AL DARNOS SU LUZ
 @traductor Eduardo Zapata
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Cante al darnos su luz
@@ -15570,6 +15846,7 @@ De todas las naciones y todos los colores,
 
 @himno 457 | SOMOS SÓLO NIÑOS
 @traductor Carmen Cortés
+@secuencia 1 2 3 2
 
 @estrofa 1
 Somos sólo niños, esto es verdad,
@@ -15587,6 +15864,7 @@ y Él es nuestro amante, dulce y fiel Pastor.
 
 @himno 458 | ¿PUEDE UN NIÑO COMO YO?
 @autor Mary Mapes Dodge
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 ¿Puede un niño como yo
@@ -15635,6 +15913,7 @@ por ti en la cruz murió::
 
 @himno 460 | CRISTO ME AMA, BIEN LO SÉ
 @autor Anna B. Warner
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Cristo me ama, bien lo sé
@@ -15677,6 +15956,7 @@ al cielo ha de llevarte, acércate a Él ya::
 
 @himno 462 | JESUCRISTO DESCENDIÓ
 @autor M. Ramsey
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Jesucristo descendió
@@ -15747,6 +16027,7 @@ cerca de mí está mi Jesús.
 
 @himno 466 | LOS ÁNGELES CANTAN HOSANNAS
 @traductor Esther López M.
+@secuencia 1 2 3 2
 
 @estrofa 1
 Los ángeles cantan hosannas;
@@ -15816,6 +16097,7 @@ toma, Jesucristo, nuestro corazón.
 
 @himno 469 | ANTE TI VENIMOS
 @adaptador E. Velasco
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Ante Ti venimos oh, Señor Jesús,
@@ -15837,6 +16119,7 @@ mas tu voz queremos siempre obedecer.
 
 @himno 470 | ¿NO SABÉIS LA HERMOSA HISTORIA?
 @autor Mireya Velasco
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 ¿No sabéis la hermosa historia
@@ -15903,6 +16186,7 @@ cual los niños que tanto amó.
 
 @himno 472 | CRISTO A LOS NIÑOS QUIERE
 @autor D. Orea Luna
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Cristo a los niños quiere
@@ -15967,6 +16251,7 @@ ven a tu templo, santo Rey,
 
 @himno 474 | QUIERE JESÚS QUE YO SEA
 @traductor Juan N. de los Santos
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Quiere Jesús que yo sea
@@ -15996,6 +16281,7 @@ yo dé felicidad.
 
 @himno 475 | DIOS DE ESTE MUNDO ES EL AUTOR
 @adaptador Severa Euresti
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Dios de este mundo es el Autor,
@@ -16102,6 +16388,7 @@ tornó los vientos en calma y paz.
 
 @himno 479 | SALEN BARCOS DE LOS PUERTOS
 @autor Thomas M. Westrup
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Salen barcos de los puertos
@@ -16480,6 +16767,7 @@ y en paz y gozo viviré. Amén.
 
 @himno 503 | FELIZ, FELIZ CUMPLEAÑOS
 @traductor Severa Euresti
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Feliz, feliz cumpleaños,
@@ -16534,6 +16822,7 @@ y me amas, oh Señor.
 
 @himno 505 | ¡OH, TU FIDELIDAD!
 @traductor Honorato Reza
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Oh, Dios eterno, tu misericordia
@@ -16627,6 +16916,7 @@ de todo corazón.
 
 @himno 508 | PORQUE ÉL VIVE
 @autor William y Gloria Gaither
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Dios nos envió a su Hijo Cristo;
@@ -16656,6 +16946,7 @@ y reinaré con mi triunfante Salvador.
 
 @himno 509 | MARAVILLOSA GRACIA
 @traductor W. R. Adell
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Maravillosa gracia
@@ -16762,6 +17053,7 @@ su amor que me salvó.
 
 @himno 512 | ÉL VINO A MI CORAZÓN
 @traductor Vicente Mendoza
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Cuán glorioso es el cambio operado en mi ser
@@ -16791,6 +17083,7 @@ cuando Él vino a mi corazón.
 
 @himno 513 | ALCANCÉ SALVACIÓN
 @traductor Pedro Grado
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 De paz inundada mi senda ya esté,
@@ -16824,6 +17117,7 @@ protege mi alma Jesús con su amor,
 
 @himno 514 | VEN A LA IGLESIA CONMIGO
 @autor C. E. Ballesteros
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 ¿Ves la iglesia que ufana levanta,
@@ -16853,6 +17147,7 @@ y a la iglesia de Cristo el Señor.
 
 @himno 515 | JUNTO AL CORAZÓN DE DIOS
 @traductor George P. Simmonds
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Hay un lugar do quiero estar,
@@ -16923,6 +17218,7 @@ de corazón. Siempre orad.
 
 @himno 518 | DE RODILLAS PARTAMOS HOY EL PAN
 @traductor Federico J. Pagura
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 De rodillas partamos hoy el pan,
@@ -16967,6 +17263,7 @@ cante en gloria celestial. Amén.
 
 @himno 520 | INVICTA IGLESIA
 @autor Eleazar Z. Pérez
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Cante triunfante la grey del Señor,
@@ -17032,6 +17329,7 @@ y danos celestial maná. Amén.
 
 @himno 523 | NUESTRA FORTALEZA
 @traductor Epigmenio Velasco
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Nuestra fortaleza, nuestra protección,
@@ -17136,6 +17434,7 @@ a Dios sea la gloria por su gran bendición.
 @himno 526 | PONME COMO UN SELLO
 @autor Enith Reyes Güido
 @autor Eduardo Novelo Gallegos
+@secuencia 1 2 3 2
 
 @estrofa 1
 El Señor nos ha concedido
@@ -17167,6 +17466,7 @@ por su grande amor.
 @himno 527 | NO A NOSOTRAS, OH JEHOVÁ
 @subtitulo (Himno oficial de la Escuela Bíblica para Misioneras)
 @autor Eduardo Novelo Gallegos
+@secuencia 1 2 1 3 1 4 1
 
 @coro
 No a nosotras, oh Jehová
@@ -17206,6 +17506,7 @@ Dios Consolador.
 
 @himno 528 | LLAMADOS A SERVIRTE
 @autor Marcelino Padilla Padilla
+@secuencia 1 2 3 2 4 2 5 2 6 2 7 2 8 2
 
 @estrofa 1
 Llamados a servirte
@@ -17288,6 +17589,7 @@ siendo un vil pecador.
 
 @himno 530 | MENSAJE DE LOS CIELOS
 @autor José L. Génis G
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Un mensaje de los cielos
@@ -17323,6 +17625,7 @@ al que es nuestro Creador.
 
 @himno 531 | ¡DAD GLORIA, DAD GLORIA!
 @autor José L. Génis G
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 En las montañas de Judá el ángel
@@ -17362,6 +17665,7 @@ el Príncipe de paz es nuestra salvación.
 
 @himno 532 | GLORIA AL NIÑITO DE BELÉN
 @autor José L. Génis G
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Gloria al Niñito de Belén,
@@ -17396,6 +17700,7 @@ de felicidad.
 
 @himno 533 | CANTE JUBILOSA HOY LA CRISTIANDAD
 @autor José L. Génis G
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Cante jubilosa hoy la cristiandad,
@@ -17425,6 +17730,7 @@ y en su linda frente un beso dará.
 
 @himno 534 | HA NACIDO EL MESÍAS ESPERADO
 @autor José L. Génis G
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Ha nacido el Mesías esperado,
@@ -17454,6 +17760,7 @@ desterrando todo odio y rencor.
 
 @himno 535 | ALABAD A DIOS
 @autor José L. Génis G
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Alabad a Dios que mostrónos su amor,
@@ -17484,6 +17791,7 @@ a su Hijo envió, démosle loor.
 
 @himno 536 | GLORIA A DIOS
 @autor José L. Génis G
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Un mensaje traemos del Dios,
@@ -17526,6 +17834,7 @@ en casa de un zagal.
 
 @himno 537 | AL HIJO ETERNO ALABEMOS
 @autor José L. Génis G
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Cantaremos siempre por la eternidad
@@ -17561,6 +17870,7 @@ reino sempiterno establecerá.
 
 @himno 538 | CANTO DE JÚBILO
 @autor José L. Génis G
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Con júbilo santo exclamemos,
@@ -17604,6 +17914,7 @@ por fe obtendrá salvación.
 
 @himno 539 | NACIÓ EL CRISTO
 @autor José L. Génis G
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Con emoción late el corazón
@@ -17633,6 +17944,7 @@ al Salvador adorad.
 
 @himno 540 | PROCLAMEMOS CON GRAN GOZO
 @autor José L. Génis G
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Proclamemos con gran gozo
@@ -17662,6 +17974,7 @@ ha enviado al Salvador.
 
 @himno 541 | GLORIA A DIOS EN LAS ALTURAS
 @autor José L. Génis G
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Gloria a Dios en las alturas,
@@ -17691,6 +18004,7 @@ del alto cielo descendió.
 
 @himno 542 | UN MENSAJE DE LOS CIELOS
 @autor José L. Génis G
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Un mensaje de los cielos
@@ -17736,6 +18050,7 @@ vencerá al diablo cruel.
 
 @himno 543 | ÁNGELES CANTARON
 @autor José L. Génis G
+@secuencia 1 2 3 2 4 2 5 2 6 2
 
 @estrofa 1
 Ángeles cantaron en Belén
@@ -17777,6 +18092,7 @@ festejemos con fervor.
 
 @himno 544 | NOCHE BELLA Y SANTA
 @autor José L. Génis G
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Noche bella y santa de divina luz,
@@ -17822,6 +18138,7 @@ del gran Salvador la Navidad.
 
 @himno 545 | EN LOS CAMPOS DE JUDEA
 @autor José L. Génis G
+@secuencia 1 2 3 2
 
 @estrofa 1
 En los campos de Judea
@@ -17857,6 +18174,7 @@ de los dones el mejor.
 
 @himno 546 | HALLARÉIS AL SANTO NIÑO
 @autor José L. Génis G
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Gloria a Dios en las alturas,
@@ -17886,6 +18204,7 @@ a los hombres que escogió.
 
 @himno 547 | BUSCAREMOS AL GRAN REY
 @autor José L. Génis G
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Una estrella refulgente

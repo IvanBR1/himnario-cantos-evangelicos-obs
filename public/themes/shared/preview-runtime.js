@@ -9,23 +9,12 @@
   let verseText;
   let verseReference;
   let fitFrame;
-  let activeTitleCard = null;
+  let activeContent = {};
 
-  function renderContent(text, titleCard) {
-    activeTitleCard = titleCard || null;
-    verseContainer.classList.toggle('title-card', Boolean(activeTitleCard));
-    verseText.textContent = '';
-    if (!activeTitleCard) {
-      verseText.textContent = text;
-      return;
-    }
-    for (const [key, className] of [['title', 'hymn-cover-title'], ['section', 'hymn-cover-section']]) {
-      if (!activeTitleCard[key]) continue;
-      const line = document.createElement('div');
-      line.className = className;
-      line.textContent = activeTitleCard[key];
-      verseText.appendChild(line);
-    }
+  function renderContent(content) {
+    activeContent = content;
+    verseContainer.classList.toggle('title-card', Boolean(content.titleCard));
+    window.HymnContent.render(verseText, content);
   }
 
   const getTheme = () => window.BibleThemeRegistry.get(selectedThemeId) || window.BibleThemeRegistry.get('classic');
@@ -128,7 +117,6 @@
 
   function renderTheme(themeId) {
     if (!window.BibleThemeRegistry.has(themeId)) return;
-    const oldText = verseText ? verseText.textContent : '';
     const oldReference = verseReference ? verseReference.textContent : '';
     const wasVisible = verseContainer && verseContainer.classList.contains('visible');
     selectedThemeId = themeId;
@@ -138,7 +126,7 @@
     verseContainer = document.getElementById('verse-container');
     verseText = document.getElementById('verse-text');
     verseReference = document.getElementById('verse-reference');
-    renderContent(oldText, activeTitleCard);
+    renderContent(activeContent);
     verseReference.textContent = oldReference;
     applySettings(activeSettings);
     if (wasVisible) showVerse();
@@ -159,7 +147,8 @@
     if (command.themeId && command.themeId !== selectedThemeId) renderTheme(command.themeId);
     if (command.settings) applySettings(command.settings);
     if (command.action === 'load') {
-      renderContent(command.content || '', command.titleCard);
+      renderContent({ text: command.content || '', titleCard: command.titleCard,
+        lines: command.lines, annotations: command.annotations });
       verseReference.textContent = command.titleCard ? '' : (command.reference || '');
       if (command.show !== false) showVerse();
       scheduleFit();

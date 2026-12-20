@@ -5,7 +5,7 @@ archivos `.txt` de esta carpeta; su nombre no determina la colección ni los him
 Se pueden renombrar o dividir en varios archivos. Cada archivo comienza así:
 
 ```text
-@formato himnario/1
+@formato himnario/2
 @coleccion extras | Extras
 ```
 
@@ -19,11 +19,12 @@ Ejemplo para el siguiente Extra; sustituir las líneas entre `< >` por la letra
 literal antes de guardarlo en un TXT:
 
 ```text
-@formato himnario/1
+@formato himnario/2
 @coleccion extras | Extras
 
 @himno 2 | TÍTULO DEL HIMNO
 @autor Desconocido
+@secuencia 1 2 3 2
 
 @estrofa 1
 <Primera línea de la primera estrofa>
@@ -48,8 +49,14 @@ continuar la numeración existente. Se admiten variantes como `@himno 428 a | T�
 
 - `@estrofa` abre una estrofa sin número explícito; `@estrofa 1` conserva el número
   de la fuente. No añadir números si el original no los tiene.
-- `@coro` o `@coro 1` abre un coro. `@repeticion` abre un bloque de repetición.
-- `@indicacion Al final` abre una parte con esa indicación, seguida de su letra.
+- `@coro`, `@coro 1` o `@coro último` abre un coro. El texto opcional completa
+  su etiqueta. `@repeticion` abre un bloque de repetición.
+- `@indicacion Al final` abre una parte con su letra de cierre. La etiqueta
+  se muestra en la referencia de la parte. Su posición se define en `@secuencia`.
+- `@nota Texto` va antes de la primera parte. Se muestra en el panel y en la
+  portada del visualizador, como la opción de cantar en canon.
+- Los paréntesis, asteriscos y palabras como «final» dentro de la letra se
+  conservan literalmente. Las marcas de formato se declaran de forma explícita.
 - Una marca de parte termina la parte anterior. `@fin` termina el himno.
 - Cada renglón de letra es una línea en el modo línea por línea. El modo Original
   muestra la parte completa. Se conservan palabras, puntuación y saltos internos;
@@ -58,10 +65,71 @@ continuar la numeración existente. Se admiten variantes como `@himno 428 a | T�
   números sueltos ni por palabras como «coro» dentro de una línea cantada.
 - Para escribir una línea cantada que empiece por `@`, usar `@@` al principio.
   Los comentarios `# ...` solo se admiten fuera de los himnos.
-- Guardar las partes en su orden original. Si hay una referencia explícita a un
-  coro ya escrito, copiar su letra bajo otro `@coro` en ese lugar. El modo Con
-  coros repite por convención un único coro después de las estrofas posteriores;
-  si hay varios coros escritos, respeta el orden explícito.
+- Guardar las partes escritas en su orden original.
+
+## Respuestas y notas dentro de la letra
+
+Las marcas siguientes se escriben en el mismo renglón que la letra.
+
+```text
+Una frase cantada [[respuesta|(respuesta)]]
+[[respuesta|(Respuesta en su propio renglón)]]
+Una llamada [[marca|*]][[nota|*Nota aclaratoria]]
+```
+
+- `[[respuesta|texto]]` conserva la respuesta cantada, incluidos los
+  paréntesis, y la muestra en cursiva con un tamaño ligeramente menor.
+  Puede aparecer en cualquier posición del renglón. En canto antifonal
+  se conserva el orden original de las intervenciones.
+- `[[marca|texto]]` muestra una llamada breve en superíndice.
+- `[[nota|texto]]` coloca una nota secundaria debajo del renglón al que
+  acompaña. En el modo línea por línea, viaja con ese renglón.
+
+Las etiquetas no se muestran en pantalla. Las respuestas siguen contando
+como letra dentro de su estrofa o coro. Las notas no crean partes ni líneas
+de avance. Los caracteres entre paréntesis sin una marca explícita conservan
+el formato normal.
+
+## Secuencia con coros
+
+`@secuencia` se declara antes de la primera parte. Sus números identifican
+los bloques de letra por su posición en el TXT, empezando en 1. Incluye
+cada bloque al menos una vez y repite los números necesarios. Los números
+impresos de estrofa o coro son etiquetas independientes.
+
+Por ejemplo, un himno con dos estrofas, un coro habitual y un cierre:
+
+```text
+@himno 3 | TÍTULO
+@autor Anónimo
+@secuencia 1 2 3 2 4
+
+@estrofa 1
+<Primera estrofa>
+
+@coro
+<Coro habitual>
+
+@estrofa 2
+<Segunda estrofa>
+
+@indicacion Al final
+<Letra del cierre>
+
+@fin
+```
+
+- Original y Línea por línea siguen los bloques 1, 2, 3, 4.
+- Con coros y Con coros (línea por línea) siguen 1, 2, 3, 2, 4.
+- Si el bloque 4 es un coro especial, escribir `@coro último` y declarar
+  `@secuencia 1 2 3 4` para cantar únicamente ese coro después de la segunda
+  estrofa. Toda la letra de cada bloque se escribe una vez por aparición en
+  el original.
+- Cuando ambos modos deben seguir el mismo recorrido, se puede omitir
+  `@secuencia`. Al insertar o mover bloques, revisar sus números en la secuencia.
+
+La versión 2 del formato incorpora el orden explícito de los coros. Los tres
+TXT del repertorio se han actualizado a esta versión.
 
 ## Autores y otros créditos
 

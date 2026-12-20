@@ -1,4 +1,4 @@
-@formato himnario/1
+@formato himnario/2
 @coleccion esforzador | Himnario Esforzador
 
 @seccion XVII | HIMNARIO ESFORZADOR
@@ -49,6 +49,7 @@ Silencio, silencio, silencio.
 
 @himno 3 | UNIÓN Y ESFUERZO
 @autor Juan Pablo Torres Salazar
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Trabajaremos por Jesús,
@@ -78,6 +79,7 @@ palabra fiel de salvación.
 
 @himno 4 | ¡GLORIA, GLORIA, ALELUYA!
 @traductor Roberto G. Savage
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Es el Dios de los ejércitos
@@ -173,6 +175,7 @@ de Dios el Padre Celestial es libro sin igual.
 
 @himno 7 | EL TEMA DE MI CANCIÓN
 @autor Haldor Lillenas
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 En las riquezas, en el gozar,
@@ -272,6 +275,7 @@ sigo confiando en Jesús, Él me sostendrá.
 
 @himno 11 | CUÁN GRANDE ES ÉL
 @traductor A. W. Hotton Rives
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Señor mi Dios, al contemplar los cielos,
@@ -359,7 +363,7 @@ la prueba yo te doy,
 ¿no ves que soy feliz
 sirviendo al Señor?
 nueva criatura soy,
-nueva soy (nueva a soy)
+nueva soy [[respuesta|(nueva a soy)]]
 
 @fin
 
@@ -549,6 +553,7 @@ fía tan sólo a Él.
 
 @himno 25 | DONDE ÉL ME GUÍE
 @autor Jorge Sánchez
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Dulces promesas son las del Señor;
@@ -605,6 +610,7 @@ en caridad, en espíritu, en fe, en limpieza.
 
 @himno 28 | NOBLE SOSTÉN
 @autor Raúl Ruíz Ávila
+@secuencia 1 2 3 2 4 2 5
 
 @estrofa 1
 Noble sostén de la esperanza mía
@@ -636,6 +642,7 @@ nunca en la lucha desmayar podré ::
 
 @himno 29 | ÉL ME SOSTENDRÁ
 @autor Robert Harkness
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Si la fe me abandonare,
@@ -687,6 +694,7 @@ y a Cristo allí cantaré.
 
 @himno 31 | DIOS DESCENDIÓ
 @traductor Roberto Dalke
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Día tan grande no puedo olvidar,
@@ -729,6 +737,7 @@ que sus heridas me dieron la vida
 
 @himno 32 | MARAVILLOSO ES DIOS
 @autor Desconocido
+@secuencia 1 2 1 3 1
 
 @coro
 Maravilloso es Dios, no entenderé;
@@ -859,6 +868,7 @@ si no te has reconciliado.
 
 @himno 38 | AMAR
 @autor Desconocido
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 La gente de nuestros tiempos
@@ -953,25 +963,26 @@ pero soldado soy.
 
 @himno 43 | AL ENTRAR EN LA NUEVA JERUSALEM
 @autor Desconocido
+@secuencia 1 2 3 2
 
 @estrofa 1
 Es el hijo del hombre y Él es Dios
-le clavaron en la cruz. (En la cruz)
+le clavaron en la cruz. [[respuesta|(En la cruz)]]
 Ningún mortal sufrió por Jesús,
-en mi lugar, si, Él murió por mí, (por mí)
+en mi lugar, si, Él murió por mí, [[respuesta|(por mí)]]
 
 @coro
-Jesús murió por mí, (por mí,)
-Él derramó su sangre carmesí, (carmesí)
+Jesús murió por mí, [[respuesta|(por mí,)]]
+Él derramó su sangre carmesí, [[respuesta|(carmesí)]]
 cuando agonizó, salvación me dio.
 ¡Oh, gloria a Dios!
-Jesús murió por mí. (Por mí.)
+Jesús murió por mí. [[respuesta|(Por mí.)]]
 
 @estrofa 2
 Al entrar en la nueva Jerusalém
-cuando vea al Salvador, (Salvador)
+cuando vea al Salvador, [[respuesta|(Salvador)]]
 con gratitud a sus pies diré:
-¡oh mi Señor! Tu sangre me salvó, (me salvó)
+¡oh mi Señor! Tu sangre me salvó, [[respuesta|(me salvó)]]
 
 @fin
 
@@ -991,10 +1002,10 @@ a veces en la luz, a veces en la sombra
 ando con Cristo el Señor.
 
 Cuando recuerdo que murió por mí,
-(No, no, no, no, no)
+[[respuesta|(No, no, no, no, no)]]
 Yo nunca retrocederé.
 Cuando recuerdo que murió por mí,
-(No, no, no, no, no)
+[[respuesta|(No, no, no, no, no)]]
 Yo nunca retrocederé ::
 
 @fin
@@ -1044,6 +1055,7 @@ nos espera la corona en el cielo.
 
 @himno 48 | PERDÓN TE RUEGO MI SEÑOR Y DIOS
 @autor C. Maud Battersby
+@secuencia 1 2 3 2
 
 @estrofa 1
 Si fui motivo de dolor, oh Cristo,
@@ -1080,6 +1092,7 @@ correrán si desmayarse.
 
 @himno 50 | MANSIÓN YO QUIERO
 @traductor Francisco Liévano
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Estoy contento, aquí en la tierra
@@ -1167,25 +1180,26 @@ su grande amor,
 
 @repeticion
 :: A sus pies un día me entregue,
-(me entregue)
+[[respuesta|(me entregue)]]
 y mi alma Él salvó por fe,
-(salvó por fe)
+[[respuesta|(salvó por fe)]]
 ahora puedo comprender
 el gran amor que siempre ha
 tenido mi Señor.
 Voy seguro por la vida, sí,
 de la mano de Jesús yo voy
 le entregado todo lo que soy,
-Él es todo para mí. (Él es todo para mí) ::
+Él es todo para mí. [[respuesta|(Él es todo para mí)]] ::
 
 @estrofa
-Él es todo para mí, (Él es todo para mí)
+Él es todo para mí, [[respuesta|(Él es todo para mí)]]
 Él es todo para mí.
 
 @fin
 
 @himno 54 | GRACIAS DIOS
 @autor Isaí Garza
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Sin temer, sin esperar,
@@ -1238,6 +1252,7 @@ de mañana te buscaré.
 
 @himno 56 | TE EXALTARÉ, MI DIOS, MI REY
 @autor Casiodoro Cárdenas
+@secuencia 1 2 3 2
 
 @estrofa 1
 Te exaltaré, mi Dios, mi Rey
@@ -1264,6 +1279,7 @@ cada día te bendeciré.
 
 @himno 57 | ALABEN TODOS
 @autor Antonio Monzón
+@secuencia 1 2 1 3 1 4 1
 
 @coro
 Alaben todos, todos juntos
@@ -1315,6 +1331,7 @@ por nosotros del cielo el Rey vendrá.
 
 @himno 59 | RECOGED, COSECHAD
 @autor Desconocido
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Contemplo al mundo y su riqueza
@@ -1323,7 +1340,7 @@ para gastar en vanidades
 y luego miro y veo las almas perecer.
 
 @coro
-Recoged, cosechad, (cosechad)
+Recoged, cosechad, [[respuesta|(cosechad)]]
 Cristo nos llama, la mies se pierde,
 no demoréis, es tarde ya,
 mirad los campos blancos ya para segar.
@@ -1364,13 +1381,14 @@ Cantaré a tu nombre ¡oh!, Altísimo,
 Que si vivimos, para Él vivimos,
 y si morimos, para Él morimos.
 Sea que vivamos o que muramos,
-:: Somos del Señor (somos Señor)
+:: Somos del Señor [[respuesta|(somos Señor)]]
 Somos del Señor ::
 
 @fin
 
 @himno 62 | PARA ANDAR CON JESÚS
 @traductor Vicente Mendoza
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 Para andar con Jesús
@@ -1412,6 +1430,7 @@ que a sus leyes divinas es fiel.
 
 @himno 63 | EL REY YA VIENE
 @autor Adap. David Herrera
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Es el mundo una locura
@@ -1521,6 +1540,7 @@ mi Jesús todo puede hacer.
 
 @himno 68 | UN DÍA MI JESUS
 @autor Desconocido
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Un día mi Jesús murió en un madero,
@@ -1548,6 +1568,7 @@ haciéndote feliz.
 
 @himno 69 | UN FUEGO DE VALOR
 @autor Desconocido
+@secuencia 1 2 3 2
 
 @estrofa 1
 Un fuego de valor de una chispa viene
@@ -1567,6 +1588,7 @@ hermoso tiempo es porque canta las aves.
 
 @himno 70 | UNIDOS EN VERDAD
 @autor Jeff Wood
+@secuencia 1 2 3 2 4
 
 @estrofa 1
 Por nuestro Señor, unidos en verdad
@@ -1576,10 +1598,10 @@ siempre Jesús nos guiará.
 
 @coro
 Vamos al cielo, Jesús nos espera;
-hay un lugar para ti (para ti),
+hay un lugar para ti [[respuesta|(para ti),]]
 contigo yo quiero cantar en el cielo;
 vamos mi hermano al hogar,
-(si, al hogar)
+[[respuesta|(si, al hogar)]]
 todos estaremos allá.
 
 @estrofa 2
@@ -1588,7 +1610,7 @@ la gran victoria cerca está,
 sin vacilación, al cielo vamos, sí,
 que nadie falta allá.
 
-(Al final)
+@indicacion Al final
 Junto al salvador, alabando con fervor,
 ¡Oh! Sí estaremos allá. Estaremos allá.
 
@@ -1609,6 +1631,7 @@ y contigo estoy”
 
 @himno 72 | UN NOMBRE NUEVO EN LA GLORIA
 @traductor J. Arturo Savage
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Una vez perdido vivía yo,
@@ -1618,11 +1641,11 @@ me llamó con tierno amor.
 
 @coro
 Hay un nombre nuevo en la gloria,
-mío es, (mío es) sí, mío es, (mío es);
+mío es, [[respuesta|(mío es)]] sí, mío es, [[respuesta|(mío es);]]
 y los ángeles cantan la historia:
-“Salvo es el pecador” (pecador).
+“Salvo es el pecador” [[respuesta|(pecador).]]
 Oh, hay un nombre nuevo en la gloria,
-mío es, (mío es), sí, mío es, (mío es);
+mío es, [[respuesta|(mío es),]] sí, mío es, [[respuesta|(mío es);]]
 todos mis pecados ya son perdonados
 ¡Gloria al Señor!
 
@@ -1662,25 +1685,25 @@ alabazas doy al Rey.
 ¿Quién podrá mi carga tierno aligerar?
 ¿quién mi vida amarga puede consolar?
 Sólo Cristo puede: todo en todo es Él
-(todo es Él)
+[[respuesta|(todo es Él)]]
 paz y luz concede Cristo siempre es fie
-(es fiel).
+[[respuesta|(es fiel).]]
 
 @estrofa 2
 Cuando de mis  bienes quierenme privar,
 ¿quién atento viene su consejo a dar?
 Sólo Cristo sabe, cómo bendecir
-(con su luz);
+[[respuesta|(con su luz);]]
 mi tristeza grande sabe compartir
-(Jesús).
+[[respuesta|(Jesús).]]
 
 @estrofa 3
 Quién dará refugio de la tempestad?
 ¿quién mi pie seguro puede encaminar?
 Sólo Cristo puede con seguridad
-(y gran luz)
+[[respuesta|(y gran luz)]]
 mi sendero incierto, nítido alumbrar
-(Jesús).
+[[respuesta|(Jesús).]]
 
 @fin
 
@@ -1698,26 +1721,27 @@ los que acuden al Señor Jesús.
 
 @himno 76 | VUELVE A NACER
 @autor Antonio Monzón
+@secuencia 1 2 1 3 1
 
 @coro
-Vuelve, vuelve a nacer (aleluya),
+Vuelve, vuelve a nacer [[respuesta|(aleluya),]]
 qué largo camino
-habrás de recorrer (aleluya),
+habrás de recorrer [[respuesta|(aleluya),]]
 si tú vuelves a nacer
 al viejo yo podrás vencer,
 entonces la luz de Dios podrás ver.
 
 @estrofa 1
-Un hombre vino a mí y dijo así (si, así)
+Un hombre vino a mí y dijo así [[respuesta|(si, así)]]
 quisiera yo saber a dónde ir;
 pasa algo que no puedes ver,
 siento el amor en mí crecer,
 y es porque Jesucristo mora en mí.
 
 @estrofa 2
-Estamos  reunidos aquí (si aquí),
+Estamos  reunidos aquí [[respuesta|(si aquí),]]
 porque todos creemos.
-Si hay alguno que no crea aquí ( si, aquí)
+Si hay alguno que no crea aquí [[respuesta|( si, aquí)]]
 le rogamos que se entregue,
 acéptalo con todo el corazón
 y usa tus dos manos;
@@ -1729,6 +1753,7 @@ y con la otra, trae un hermano.
 @himno 77 | ALABAD SERVIDORES DE JEHOVÁ
 @subtitulo (Salmo 113)
 @autor Desconocido
+@secuencia 1 2 3 2 4
 
 @estrofa 1
 Alabad servidores de Jehová,
@@ -1742,13 +1767,13 @@ sea alabado su nombre.
 Grande sobre todas las naciones
 es Jehová,
 por encima de los cielos
-es su *gloria.
-(por encima de los cielos su gloria).
+es su [[marca|*]]gloria.
+[[respuesta|(por encima de los cielos su gloria).]]
 ¿Quién como el Señor nuestro Dios
 que se sienta en las alturas
 y baja para ver
-:: los cielos y la *tierra?
-(Aleluya) ::
+:: los cielos y la [[marca|*]]tierra?
+[[respuesta|(Aleluya)]] ::
 
 @estrofa 2
 Él levanta del polvo al desvalido,
@@ -1758,7 +1783,7 @@ con los príncipes de su pueblo,
 Él asienta a la estéril como madre
 de hijos jubilosa.
 
-@indicacion al final
+@indicacion Al final
 Los cielos y la tierra.
 
 @fin
@@ -1804,6 +1829,7 @@ Cristo el Rey de Gloria es mi Salvador.
 
 @himno 80 | LOS QUE CON LÁGRIMAS SEMBRARON
 @autor Alfredo Colom M
+@secuencia 1 2 3 2
 
 @estrofa 1
 Los que con lágrimas sembraron,
@@ -1812,8 +1838,8 @@ Donde sus lágrimas regaron,
 hermosas flores crecerán.
 
 @coro
-:: Andando irán (andando irán),
-Llorando irán (llorando irán),
+:: Andando irán [[respuesta|(andando irán),]]
+Llorando irán [[respuesta|(llorando irán),]]
 Pero felices volverán ::
 
 @estrofa 2
@@ -1880,6 +1906,7 @@ Al Señor.
 
 @himno 83 | SIEMPRE HAY ALGO BUENO
 @autor Desconocido
+@secuencia 1 2 3 2
 
 @estrofa 1
 Siempre hay algo bueno que tú puedes hacer,
@@ -1925,6 +1952,7 @@ porque Cristo en la roca está.
 
 @himno 85 | ¿PARA QUÉ PECAR?
 @autor Alfredo Colom M
+@secuencia 1 2 3 2
 
 @estrofa 1
 ¿Para qué pecar si soy salvo,
@@ -1950,6 +1978,7 @@ donde el mundo no entrará.
 
 @himno 86 | VINE A ALABAR A DIOS
 @autor Desconocido
+@secuencia 1 2 1 3 1
 
 @coro
 :: Vine a alabar a Dios ::
@@ -1974,6 +2003,7 @@ vine a alabar a Dios.
 
 @himno 87 | YO HE DE ESTAR LISTO
 @autor Desconocido
+@secuencia 1 2 1 3 4
 
 @coro
 :::Yo he de estar listo::
@@ -1993,7 +2023,7 @@ ven a Jerusalém como yo,
 al cielo todos pueden ir,
 ven a Jerusalem como yo.
 
-( Coro último)
+@coro último
 :::Yo he de estar listo::
 a ir a Jerusalem como Juan.
 :::Yo he de estar listo:::
@@ -2040,6 +2070,7 @@ las alabanzas a Cristo Él salvador?
 
 @himno 90 | MI DIOS ES REAL
 @autor Desconocido
+@secuencia 1 2 3 2
 
 @estrofa 1
 Hay cosas que yo no comprendo,
@@ -2066,6 +2097,7 @@ porque lo siento en mí ser.
 
 @himno 91 | VEN, AMIGO, A JESÚS
 @autor Juan M. Isáis
+@secuencia 1 2 3 2
 
 @estrofa 1
 Ven, amigo a Jesús, pues Él murió por ti;
@@ -2093,6 +2125,7 @@ y no tendrás pesar, sino consolación.
 
 @himno 92 | LA CREACIÓN
 @autor José Juan Naula Yupangui
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Dios ha hecho todo lo que el ojo ve;
@@ -2190,7 +2223,7 @@ cuando Cristo venga otra vez.
 @traductor Geo P. Simmonds
 
 @estrofa
-Yo subiré, si al cielo subiré (subiré),
+Yo subiré, si al cielo subiré [[respuesta|(subiré),]]
 al venir Jesús, al cielo subiré,
 la trompeta sonará
 y en el mundo no he de estar,
@@ -2211,6 +2244,7 @@ alabanzas a Jesús.
 
 @himno 98 | REDENCIÓN
 @autor Desconocido
+@secuencia 1 2 3 2
 
 @estrofa 1
 Hace años escuché que Jesús volverá,
@@ -2220,10 +2254,10 @@ pues ahora bien yo sé,
 que mi Cristo muy pronto volverá.
 
 @coro
-Todos proclaman con poder (con poder)
+Todos proclaman con poder [[respuesta|(con poder)]]
 las señales anuncian ya el fin.
-(anuncian ya el fin).
-Atención (atención), la vista levantad,
+[[respuesta|(anuncian ya el fin).]]
+Atención [[respuesta|(atención),]] la vista levantad,
 la Redención muy cerca ya está.
 
 @estrofa 2
@@ -2352,6 +2386,7 @@ maravilloso es Él.
 
 @himno 105 | BRILLA EN EL SITIO DONDE ESTÉS
 @autor Charles H. Gabriel
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Nunca esperes el momento
@@ -2411,6 +2446,7 @@ Cristo me libró de mi maldad.
 
 @himno 108 | ME HA TOCADO
 @autor Desconocido
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 En pecado yo vivía,
@@ -2460,35 +2496,37 @@ caminando con Cristo el Señor.
 
 @himno 110 | DE TAL MANERA ME AMÓ
 @traductor Speros D. Athans
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Crucificado por mí fue Jesús,
 de tal manera me amó,
 sin murmurar fue llevado a la cruz,
-de tal manera me amó (me amó).
+de tal manera me amó [[respuesta|(me amó).]]
 
 @coro
 De tal manera me amó;
-de tal manera me amó (me amó);
+de tal manera me amó [[respuesta|(me amó);]]
 Cristo en la cruz del Calvario murió;
-de tal manera me amó (me amó).
+de tal manera me amó [[respuesta|(me amó).]]
 
 @estrofa 2
 El inocente Cordero de Dios,
 de tal manera me amó.
 Y por salvarme sufrió muerte atroz,
-de tal manera me amó (me amó).
+de tal manera me amó [[respuesta|(me amó).]]
 
 @estrofa 3
 En mi lugar padeció aflicción,
 de tal manera me amó.
 Y consumó mi eternal salvación,
-de tal manera me amó (me amó).
+de tal manera me amó [[respuesta|(me amó).]]
 
 @fin
 
 @himno 111 | CUANDO YO SENTÍ EL AMOR DE DIOS
 @autor Desconocido
+@secuencia 1 2 3 2
 
 @estrofa 1
 Cuando yo sentí el amor de Dios
@@ -2514,6 +2552,7 @@ su justicia en la cruz.
 
 @himno 112 | VICTORIA EN CRISTO
 @traductor Honorato T. Reza
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Oí bendita historia,
@@ -2559,32 +2598,33 @@ tributo al Redentor.
 
 @himno 113 | UN PALACIO TENGO ALLÁ
 @autor Desconocido
+@secuencia 1 2 3 2
 
 @estrofa 1
 Un palacio tengo allá
-más lindo que el sol, (¡oh gloria!)
+más lindo que el sol, [[respuesta|(¡oh gloria!)]]
 un palacio tengo allá,
 más lindo que el sol,
 un palacio tengo allá,
 más lindo que el sol,
-con mi buen Jesús (¡oh, gloria!)
+con mi buen Jesús [[respuesta|(¡oh, gloria!)]]
 
 @coro
 Bendito Cristo,
-contigo estaré, (¡oh, gloria!)
+contigo estaré, [[respuesta|(¡oh, gloria!)]]
 bendito Cristo,
-contigo estaré, (¡oh, gloria!)
+contigo estaré, [[respuesta|(¡oh, gloria!)]]
 bendito Cristo,
 contigo estaré en el más allá.
 
 @estrofa 2
 Si tú quieres ir al cielo,
-ven al Señor, (¡oh, amigo!)
+ven al Señor, [[respuesta|(¡oh, amigo!)]]
 Si tú quieres ir al cielo,
 ven al Señor,
 Si tú quieres ir al cielo,
 ven al Señor,
-ven, sin demorar. (¡oh, amigo!)
+ven, sin demorar. [[respuesta|(¡oh, amigo!)]]
 
 @fin
 
@@ -2630,6 +2670,7 @@ mis enemigos ::
 
 @himno 116 | YO SOY SOLDADO DE JESÚS
 @autor Isaac Watts
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Yo soy soldado de Jesús
@@ -2864,6 +2905,7 @@ vamos por el camino, para hacernos renacer.
 
 @himno 130 | SOMOS UNO ES ESPÍRITU
 @traductor Federico J. Pagura
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 :: Somos uno en Espíritu y en el Señor ::
@@ -2992,6 +3034,7 @@ Y así, bien felices siempre hemos de estar.
 
 @himno 136 | ÁNGELES CANTANDO ESTÁN
 @traductor George P. Simmonds
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Ángeles cantando están
@@ -3021,6 +3064,7 @@ al recién nacido Rey.
 
 @himno 137 | VE, DI EN LAS MONTAÑAS
 @traductor Adolfo Robleto
+@secuencia 1 2 1 3 1 4 1
 
 @coro
 Ve, di en las montañas,
@@ -3050,6 +3094,7 @@ los hombres a salvar.
 
 @himno 138 | VENGA, PRESTO LA ANTORCHA
 @autor Desconocido
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Venga, venga presto la antorcha
@@ -3077,6 +3122,7 @@ ofrendando el corazón.
 
 @himno 139 | NOEL
 @traductor Adolfo Robleto
+@secuencia 1 2 3 2
 
 @estrofa 1
 El primer Noel el ángel cantó
@@ -3157,6 +3203,7 @@ y vistámonos de las armas de luz.
 @himno 142 | COMO EL CIERVO ANHELA
 @subtitulo (Salmo 42)
 @autor David R. González F
+@secuencia 1 2 3 2 4
 
 @estrofa 1
 Como el ciervo
@@ -3166,7 +3213,7 @@ por Ti mi alma oh Dios.
 
 @coro
 :: Mi alma tiene sed
-de Dios (de Dios),
+de Dios [[respuesta|(de Dios),]]
 del Dios que vivo está ::
 
 @estrofa 2
@@ -3175,9 +3222,9 @@ oh alma dentro de mí?
 Espera a Dios
 porque Él es mi salvación.
 
-@indicacion al final
+@indicacion Al final
 Del Dios que vivo está.
-(Como el ciervo anhela las aguas del río).
+[[respuesta|(Como el ciervo anhela las aguas del río).]]
 
 @fin
 
@@ -3262,6 +3309,7 @@ gracias yo le doy.
 
 @himno 147 | ENSÉÑAME
 @autor Elías Garfias González
+@secuencia 1 2 3 2
 
 @estrofa 1
 Enséñame, oh Señor, a consagrarme
@@ -3290,19 +3338,17 @@ con toda corrección.
 
 @himno 148 | JEHOVÁ ES MI PASTOR
 @autor Desconocido
+@nota (* se puede cantar en forma de canon)
 
 @repeticion
 :: Jehová es mi Pastor,
 camino yo con Él,
 me guía a aguas quietas,
 camino yo con Él.
-* Siempre, siempre,
+[[marca|*]] Siempre, siempre,
 camino yo con Él,
 Siempre, siempre,
 camino yo con Él ::
-
-@estrofa
-(* se puede cantar en forma de canon)
 
 @fin
 
@@ -3334,6 +3380,7 @@ a Nínive a predicar.
 @himno 150 | LA LEY DE JEHOVÁ ES PERFECTA
 @subtitulo (Salmo 19)
 @autor Manuel Bonilla
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 La ley de Jehová es perfecta,
@@ -3363,6 +3410,7 @@ todos ellos son justos.
 
 @himno 151 | MANTOS Y PALMAS
 @autor Rubén Ruíz
+@secuencia 1 2 3 2
 
 @estrofa 1
 Mantos y palmas esparciendo va
@@ -3408,6 +3456,7 @@ anunciando la venida de Jesús el Salvador.
 
 @himno 153 | ME CAMBIÓ
 @autor Desconocido
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Algo sucedió el día que me rendí a Él,
@@ -3416,12 +3465,12 @@ Con su amor me enseñó a amar a los demás
 y ahora quiero serle siempre fiel.
 
 @coro
-Me cambió, (me cambió),
-me cambió, (me cambió),
+Me cambió, [[respuesta|(me cambió),]]
+me cambió, [[respuesta|(me cambió),]]
 alegría, gozo y paz me dio a mí.
-(Sí, a mí).
-Me cambió, (me cambió),
-me cambió, (me cambió),
+[[respuesta|(Sí, a mí).]]
+Me cambió, [[respuesta|(me cambió),]]
+me cambió, [[respuesta|(me cambió),]]
 y puede hacer lo mismo para ti.
 
 @estrofa 2
@@ -3478,6 +3527,7 @@ Tuyo soy Jesús.
 
 @himno 156 | NUNCA TEMERÉ
 @autor Carlos A. Rojano Cruz
+@secuencia 1 2 3 2 4 2
 
 @estrofa 1
 Cuando estoy muy triste o tengo temor,
@@ -3523,6 +3573,7 @@ A Él le pertenecen;
 
 @himno 158 | QUÉ SONIDO GRATO
 @autor Desconocido
+@secuencia 1 2 3 2 4 2 5 2
 
 @estrofa 1
 ¿Qué sonido grato se oye aquí y allá?
