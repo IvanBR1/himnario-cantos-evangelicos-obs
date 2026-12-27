@@ -17,7 +17,7 @@ function semanticDigest(database) {
 }
 
 test('los 714 himnos conservan letras, partes, notas y créditos revisados', () => {
-  assert.equal(semanticDigest(buildDatabase()), '075c0cdbc699e891c8cbf574499aff17fdd282a7508ebf26c27c9038b428a4e7');
+  assert.equal(semanticDigest(buildDatabase()), 'd07fe37ddc9dffc6365575f53fbf9638634f6f836381e4cbfb1ed02c2c9ac3bb');
 });
 
 test('solo las directivas explícitas cambian la presentación', () => {
@@ -53,6 +53,7 @@ test('el cierre se canta una vez y el coro último sustituye al habitual', () =>
   for (const number of [28, 70, 77, 142]) {
     const hymn = hymns.get('esforzador-' + number);
     assert.equal(hymn.parts.at(-1).type, 'instruction');
+    assert.equal(hymn.parts.at(-1).label, 'Al final');
     assert.deepEqual(hymn.sequence.performance.map(item => item.partId), number === 28
       ? [1, 2, 3, 2, 4, 2, 5] : [1, 2, 3, 2, 4]);
   }

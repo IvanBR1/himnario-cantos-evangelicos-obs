@@ -202,8 +202,8 @@ function parseSource(text, filename = '<fuente>') {
       requireValue(command !== 'indicacion' || value, 'Valor inválido para @indicacion');
       const number = (command === 'estrofa' || command === 'coro') && numeric ? Number(value) : null;
       part = {
-        type: PART_TYPES[command], number, lines: [], label: command === 'coro' ? (value ? `Coro ${value}` : 'Coro')
-          : command === 'indicacion' ? `[${value}]` : value || null
+        type: PART_TYPES[command], number, lines: [],
+        label: command === 'coro' ? (value ? `Coro ${value}` : 'Coro') : value || null
       };
     } else requireValue(false, `Directiva desconocida: @${command}`);
   }
