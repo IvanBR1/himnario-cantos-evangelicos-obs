@@ -147,8 +147,10 @@
     if (command.themeId && command.themeId !== selectedThemeId) renderTheme(command.themeId);
     if (command.settings) applySettings(command.settings);
     if (command.action === 'load') {
-      renderContent({ text: command.content || '', titleCard: command.titleCard,
-        lines: command.lines, annotations: command.annotations });
+      renderContent({
+        text: command.content || '', titleCard: command.titleCard,
+        lines: command.lines, annotations: command.annotations
+      });
       verseReference.textContent = command.titleCard ? '' : (command.reference || '');
       if (command.show !== false) showVerse();
       scheduleFit();

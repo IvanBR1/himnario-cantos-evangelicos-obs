@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,81 +9,133 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="/assets/css/panel.css?v=20261220-notas">
 </head>
+
 <body>
   <div class="main-container">
     <header class="app-header">
       <div class="brand">
         <span class="brand-mark"><i class="fas fa-music"></i></span>
-        <div><span class="panel-kicker">Control de transmisión</span><h1>Himnario OBS</h1></div>
+        <div><span class="panel-kicker">Control de transmisión</span>
+          <h1>Himnario OBS</h1>
+        </div>
       </div>
       <div class="header-actions">
-        <div class="database-status" id="database-status"><span class="status-dot"></span><span>Cargando biblioteca…</span></div>
-        <button id="settings-button" class="icon-button" type="button" aria-label="Abrir configuración" aria-controls="settings-drawer" aria-expanded="false" title="Configuración"><i class="fas fa-sliders"></i></button>
+        <div class="database-status" id="database-status"><span class="status-dot"></span><span>Cargando
+            biblioteca…</span></div>
+        <button id="settings-button" class="icon-button" type="button" aria-label="Abrir configuración"
+          aria-controls="settings-drawer" aria-expanded="false" title="Configuración"><i
+            class="fas fa-sliders"></i></button>
       </div>
     </header>
 
     <main class="workspace">
-    <section class="control-panel">
-      <div class="panel-heading">
-        <div><span class="step-number">01</span><div><h2>Elegir himno</h2><p>Busca en la biblioteca local</p></div></div>
-      </div>
-      <div class="form-container">
-        <div class="field-row">
+      <section class="control-panel">
+        <div class="panel-heading">
+          <div><span class="step-number">01</span>
+            <div>
+              <h2>Elegir himno</h2>
+              <p>Busca en la biblioteca local</p>
+            </div>
+          </div>
+        </div>
+        <div class="form-container">
+          <div class="field-row">
+            <div class="form-group">
+              <label for="collection-select">Colección</label>
+              <select id="collection-select"></select>
+            </div>
+            <div class="form-group mode-field">
+              <label for="sequence-mode">Presentación</label>
+              <select id="sequence-mode">
+                <option value="source">Original</option>
+                <option value="performance">Con coros</option>
+                <option value="lines">Línea por línea</option>
+                <option value="performanceLines">Con coros (línea por línea)</option>
+              </select>
+            </div>
+          </div>
           <div class="form-group">
-            <label for="collection-select">Colección</label>
-            <select id="collection-select"></select>
+            <label for="hymn-search">Buscar himno</label>
+            <div class="select-search-container">
+              <input type="text" id="hymn-search" class="select-with-search"
+                placeholder="Buscar por número, título o letra…" autocomplete="off">
+              <button id="hymn-search-clear" class="search-clear" type="button" aria-label="Limpiar búsqueda de himnos"
+                title="Limpiar búsqueda" hidden><i class="fas fa-xmark"></i></button>
+              <span class="search-icon"><i class="fas fa-search"></i></span>
+              <div id="hymn-dropdown" class="search-dropdown hymn-dropdown"></div>
+            </div>
           </div>
-          <div class="form-group mode-field">
-            <label for="sequence-mode">Presentación</label>
-            <select id="sequence-mode"><option value="source">Original</option><option value="performance">Con coros</option><option value="lines">Línea por línea</option><option value="performanceLines">Con coros (línea por línea)</option></select>
+          <details class="program-panel" id="program-panel">
+            <summary><i class="fas fa-list-ol" aria-hidden="true"></i> Programados <span id="program-count">0</span>
+            </summary>
+            <div class="program-body">
+              <ol id="program-list" class="program-list"></ol>
+            </div>
+          </details>
+          <div class="selection-meta" id="selection-meta" hidden>
+            <button type="button" id="program-bookmark" class="passage-bookmark"
+              aria-label="Guardar himno en programados" title="Guardar himno en programados" aria-pressed="false"><i
+                class="fas fa-bookmark" aria-hidden="true"></i></button>
+            <strong id="selected-hymn-title"></strong>
+            <span id="selected-hymn-section"></span>
+            <span id="selected-hymn-note" class="hymn-note"></span>
+          </div>
+          <div class="transport">
+            <button id="prev-line" class="btn btn-primary" type="button" title="Parte anterior"><i
+                class="fas fa-arrow-left"></i><span>Anterior</span></button>
+            <div class="line-counter"><small>Parte</small><strong id="line-counter">— / —</strong></div>
+            <button id="next-line" class="btn btn-primary" type="button"
+              title="Parte siguiente"><span>Siguiente</span><i class="fas fa-arrow-right"></i></button>
+          </div>
+          <div class="broadcast-control">
+            <div><span class="broadcast-icon"><i class="fas fa-tower-broadcast"></i></span><span><strong>Salida en
+                  vivo</strong><small>Mostrar esta parte en OBS</small></span></div><label class="switch"><input
+                type="checkbox" id="visibility-toggle"><span class="slider"></span></label>
           </div>
         </div>
-        <div class="form-group">
-          <label for="hymn-search">Buscar himno</label>
-          <div class="select-search-container">
-            <input type="text" id="hymn-search" class="select-with-search" placeholder="Buscar por número, título o letra…" autocomplete="off">
-            <button id="hymn-search-clear" class="search-clear" type="button" aria-label="Limpiar búsqueda de himnos" title="Limpiar búsqueda" hidden><i class="fas fa-xmark"></i></button>
-            <span class="search-icon"><i class="fas fa-search"></i></span>
-            <div id="hymn-dropdown" class="search-dropdown hymn-dropdown"></div>
-          </div>
-        </div>
-        <details class="program-panel" id="program-panel">
-          <summary><i class="fas fa-list-ol" aria-hidden="true"></i> Programados <span id="program-count">0</span></summary>
-          <div class="program-body">
-            <ol id="program-list" class="program-list"></ol>
-          </div>
-        </details>
-        <div class="selection-meta" id="selection-meta" hidden>
-          <button type="button" id="program-bookmark" class="passage-bookmark" aria-label="Guardar himno en programados" title="Guardar himno en programados" aria-pressed="false"><i class="fas fa-bookmark" aria-hidden="true"></i></button>
-          <strong id="selected-hymn-title"></strong>
-          <span id="selected-hymn-section"></span>
-          <span id="selected-hymn-note" class="hymn-note"></span>
-        </div>
-        <div class="transport">
-          <button id="prev-line" class="btn btn-primary" type="button" title="Parte anterior"><i class="fas fa-arrow-left"></i><span>Anterior</span></button>
-          <div class="line-counter"><small>Parte</small><strong id="line-counter">— / —</strong></div>
-          <button id="next-line" class="btn btn-primary" type="button" title="Parte siguiente"><span>Siguiente</span><i class="fas fa-arrow-right"></i></button>
-        </div>
-        <div class="broadcast-control"><div><span class="broadcast-icon"><i class="fas fa-tower-broadcast"></i></span><span><strong>Salida en vivo</strong><small>Mostrar esta parte en OBS</small></span></div><label class="switch"><input type="checkbox" id="visibility-toggle"><span class="slider"></span></label></div>
-      </div>
-    </section>
+      </section>
 
-    <section class="preview-panel">
-      <div class="panel-heading preview-heading"><div><span class="step-number">02</span><div><h2>Vista previa</h2><p>Contenido listo para pantalla</p></div></div><span class="live-pill"><span></span> OBS</span></div>
-      <div class="preview-content">
-        <div id="preview-current" class="preview-verse current"><div class="verse-header"><span class="verse-ref">Actual</span><span class="part-badge" id="current-type"></span></div><div class="verse-text">Seleccione un himno</div></div>
-        <div id="preview-next" class="preview-verse next"><div class="verse-header"><span class="verse-ref">Siguiente</span></div><div class="verse-text">—</div></div>
-      </div>
-      <div class="obs-url"><span><i class="fas fa-display"></i> URL del visor</span><code id="obs-url"></code></div>
-    </section>
+      <section class="preview-panel">
+        <div class="panel-heading preview-heading">
+          <div><span class="step-number">02</span>
+            <div>
+              <h2>Vista previa</h2>
+              <p>Contenido listo para pantalla</p>
+            </div>
+          </div><span class="live-pill"><span></span> OBS</span>
+        </div>
+        <div class="preview-content">
+          <div id="preview-current" class="preview-verse current">
+            <div class="verse-header"><span class="verse-ref">Actual</span><span class="part-badge"
+                id="current-type"></span></div>
+            <div class="verse-text">Seleccione un himno</div>
+          </div>
+          <div id="preview-next" class="preview-verse next">
+            <div class="verse-header"><span class="verse-ref">Siguiente</span></div>
+            <div class="verse-text">—</div>
+          </div>
+        </div>
+        <div class="obs-url"><span><i class="fas fa-display"></i> URL del visor</span><code id="obs-url"></code></div>
+      </section>
     </main>
   </div>
 
   <aside id="settings-drawer" class="settings-drawer" aria-hidden="true" aria-labelledby="settings-title">
-    <div class="settings-header"><div><h2 id="settings-title">Personalización</h2></div><button id="settings-close" class="icon-button" type="button" aria-label="Cerrar configuración"><svg class="close-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 3l10 10M13 3L3 13" /></svg></button></div>
+    <div class="settings-header">
+      <div>
+        <h2 id="settings-title">Personalización</h2>
+      </div><button id="settings-close" class="icon-button" type="button" aria-label="Cerrar configuración"><svg
+          class="close-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+          <path d="M3 3l10 10M13 3L3 13" />
+        </svg></button>
+    </div>
     <div class="settings-body">
       <section class="settings-section panel-appearance-section">
-        <div class="settings-section-heading"><span>00</span><div><h3>Panel</h3></div></div>
+        <div class="settings-section-heading"><span>00</span>
+          <div>
+            <h3>Panel</h3>
+          </div>
+        </div>
         <label for="panel-appearance">Apariencia general</label>
         <select id="panel-appearance">
           <option value="normal">Normal</option>
@@ -90,30 +143,73 @@
           <option value="minimal">Minimalista</option>
         </select>
       </section>
-      <section class="settings-section"><div class="settings-section-heading"><span>01</span><div><h3>Estilo</h3></div></div><div id="theme-list" class="theme-list" role="radiogroup" aria-label="Temas disponibles"></div></section>
+      <section class="settings-section">
+        <div class="settings-section-heading"><span>01</span>
+          <div>
+            <h3>Estilo</h3>
+          </div>
+        </div>
+        <div id="theme-list" class="theme-list" role="radiogroup" aria-label="Temas disponibles"></div>
+      </section>
       <section class="settings-section settings-grid">
-        <div class="settings-section-heading"><span>02</span><div><h3>Tipografía y posición</h3></div></div>
-        <label for="horizontal-align">Posición horizontal</label><select id="horizontal-align"><option value="left">Izquierda</option><option value="center">Centro</option><option value="right">Derecha</option></select>
-        <label for="vertical-align">Posición vertical</label><select id="vertical-align"><option value="top">Arriba</option><option value="center">Centro</option><option value="bottom">Abajo</option></select>
+        <div class="settings-section-heading"><span>02</span>
+          <div>
+            <h3>Tipografía y posición</h3>
+          </div>
+        </div>
+        <label for="horizontal-align">Posición horizontal</label><select id="horizontal-align">
+          <option value="left">Izquierda</option>
+          <option value="center">Centro</option>
+          <option value="right">Derecha</option>
+        </select>
+        <label for="vertical-align">Posición vertical</label><select id="vertical-align">
+          <option value="top">Arriba</option>
+          <option value="center">Centro</option>
+          <option value="bottom">Abajo</option>
+        </select>
         <label for="font-family">Tipo de letra</label><select id="font-family"></select>
-        <div class="switch-container compact auto-fit-control"><span><strong>Ajustar al contenedor</strong><small>Calcula el mayor texto que cabe sin recortarlo</small></span><label class="switch"><input type="checkbox" id="auto-fit-toggle"><span class="slider"></span></label></div>
-            <label for="reference-size">Tamaño de la referencia <output for="reference-size" id="reference-size-value"></output></label>
-            <input type="range" id="reference-size" min="14" max="64" value="32">
-        <label for="font-size">Tamaño manual <output for="font-size" id="font-size-value"></output></label><input type="range" id="font-size" min="18" max="96">
+        <div class="switch-container compact auto-fit-control"><span><strong>Ajustar al
+              contenedor</strong><small>Calcula el mayor texto que cabe sin recortarlo</small></span><label
+            class="switch"><input type="checkbox" id="auto-fit-toggle"><span class="slider"></span></label></div>
+        <label for="reference-size">Tamaño de la referencia <output for="reference-size"
+            id="reference-size-value"></output></label>
+        <input type="range" id="reference-size" min="14" max="64" value="32">
+        <label for="font-size">Tamaño manual <output for="font-size" id="font-size-value"></output></label><input
+          type="range" id="font-size" min="18" max="96">
         <label for="text-color">Color del texto</label><input type="color" id="text-color">
-        <label for="text-align">Alineación del texto</label><select id="text-align"><option value="left">Izquierda</option><option value="center">Centro</option><option value="right">Derecha</option></select>
-        <label for="line-height">Espaciado entre líneas <output for="line-height" id="line-height-value"></output></label><input type="range" id="line-height" min="0.8" max="2.5" step="0.1">
+        <label for="text-align">Alineación del texto</label><select id="text-align">
+          <option value="left">Izquierda</option>
+          <option value="center">Centro</option>
+          <option value="right">Derecha</option>
+        </select>
+        <label for="line-height">Espaciado entre líneas <output for="line-height"
+            id="line-height-value"></output></label><input type="range" id="line-height" min="0.8" max="2.5" step="0.1">
       </section>
       <section class="settings-section settings-grid">
-        <div class="settings-section-heading"><span>03</span><div><h3>Fondo y contraste</h3></div></div>
+        <div class="settings-section-heading"><span>03</span>
+          <div>
+            <h3>Fondo y contraste</h3>
+          </div>
+        </div>
         <label for="background-color">Color del fondo</label><input type="color" id="background-color">
-        <label for="background-opacity">Opacidad del fondo <output for="background-opacity" id="background-opacity-value"></output></label><input type="range" id="background-opacity" min="0" max="100">
-        <div class="switch-container compact"><span class="switch-label">Mostrar fondo del tema</span><label class="switch"><input type="checkbox" id="background-toggle"><span class="slider"></span></label></div>
-        <label for="padding">Márgenes internos <output for="padding" id="padding-value"></output></label><input type="range" id="padding" min="0" max="120">
-        <label for="max-width">Ancho máximo <output for="max-width" id="max-width-value"></output></label><input type="range" id="max-width" min="320" max="1800" step="20">
-        <label for="text-effect">Efecto de contraste</label><select id="text-effect"><option value="none">Ninguno</option><option value="shadow">Sombra</option><option value="outline">Contorno</option><option value="contrast">Contraste</option></select>
+        <label for="background-opacity">Opacidad del fondo <output for="background-opacity"
+            id="background-opacity-value"></output></label><input type="range" id="background-opacity" min="0"
+          max="100">
+        <div class="switch-container compact"><span class="switch-label">Mostrar fondo del tema</span><label
+            class="switch"><input type="checkbox" id="background-toggle"><span class="slider"></span></label></div>
+        <label for="padding">Márgenes internos <output for="padding" id="padding-value"></output></label><input
+          type="range" id="padding" min="0" max="120">
+        <label for="max-width">Ancho máximo <output for="max-width" id="max-width-value"></output></label><input
+          type="range" id="max-width" min="320" max="1800" step="20">
+        <label for="text-effect">Efecto de contraste</label><select id="text-effect">
+          <option value="none">Ninguno</option>
+          <option value="shadow">Sombra</option>
+          <option value="outline">Contorno</option>
+          <option value="contrast">Contraste</option>
+        </select>
       </section>
-      <button id="reset-theme-settings" class="btn btn-secondary" type="button"><i class="fas fa-rotate-left"></i> Restaurar valores del tema</button>
+      <button id="reset-theme-settings" class="btn btn-secondary" type="button"><i class="fas fa-rotate-left"></i>
+        Restaurar valores del tema</button>
     </div>
   </aside>
   <div id="settings-scrim" class="settings-scrim" hidden></div>
@@ -122,4 +218,5 @@
   <script src="/assets/js/control.js?v=20261220-notas"></script>
   <script src="/assets/js/panel-appearance.js"></script>
 </body>
+
 </html>

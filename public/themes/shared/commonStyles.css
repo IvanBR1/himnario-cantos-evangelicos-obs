@@ -17,10 +17,28 @@
     --verse-filter: none;
 }
 
-* { box-sizing: border-box; }
-html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; }
-body { background: transparent; }
-.obs-stage { position: fixed; inset: 0; overflow: hidden; }
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    overflow: hidden;
+}
+
+body {
+    background: transparent;
+}
+
+.obs-stage {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+}
+
 .verse-container {
     position: absolute;
     top: var(--verse-top);
@@ -37,8 +55,14 @@ body { background: transparent; }
     overflow: hidden;
     transition: opacity .45s ease, transform .55s cubic-bezier(.16, 1, .3, 1);
 }
-.verse-container.visible { opacity: 1; transform: translate(var(--verse-translate-x), var(--verse-translate-y)) scale(1); }
-.verse-text, .verse-text * {
+
+.verse-container.visible {
+    opacity: 1;
+    transform: translate(var(--verse-translate-x), var(--verse-translate-y)) scale(1);
+}
+
+.verse-text,
+.verse-text * {
     color: var(--verse-text-color) !important;
     font-family: var(--verse-font-family) !important;
     font-size: var(--verse-font-size) !important;
@@ -49,7 +73,14 @@ body { background: transparent; }
     overflow-wrap: anywhere;
     white-space: pre-line;
 }
-.verse-reference { color: var(--verse-text-color); font-family: var(--verse-font-family); text-align: var(--verse-text-align); text-shadow: var(--verse-text-shadow); }
+
+.verse-reference {
+    color: var(--verse-text-color);
+    font-family: var(--verse-font-family);
+    text-align: var(--verse-text-align);
+    text-shadow: var(--verse-text-shadow);
+}
+
 #verse-reference {
     width: 100%;
     min-width: 0;
@@ -58,23 +89,59 @@ body { background: transparent; }
     font-size: var(--verse-reference-size, 32px);
     color: var(--verse-reference-color, #e4c27c);
 }
-.classic-card { --verse-reference-color: #9ecbff; }
-.broadcast-card { --verse-reference-color: #a8ccff; }
-.glass-card { --verse-reference-color: #b4e7ff; }
-.editorial-card { --verse-reference-color: #6f1d2b; }
-.minimal-card { --verse-reference-color: #bacde1; }
-.neon-card { --verse-reference-color: #9defff; }
-.ribbon-card { --verse-reference-color: #fff0c4; }
-.spotlight-card { --verse-reference-color: #e6c787; }
-body[data-auto-fit="true"] .verse-text { width: 100%; min-width: 0; }
+
+.classic-card {
+    --verse-reference-color: #9ecbff;
+}
+
+.broadcast-card {
+    --verse-reference-color: #a8ccff;
+}
+
+.glass-card {
+    --verse-reference-color: #b4e7ff;
+}
+
+.editorial-card {
+    --verse-reference-color: #6f1d2b;
+}
+
+.minimal-card {
+    --verse-reference-color: #bacde1;
+}
+
+.neon-card {
+    --verse-reference-color: #9defff;
+}
+
+.ribbon-card {
+    --verse-reference-color: #fff0c4;
+}
+
+.spotlight-card {
+    --verse-reference-color: #e6c787;
+}
+
+body[data-auto-fit="true"] .verse-text {
+    width: 100%;
+    min-width: 0;
+}
+
 body[data-auto-fit="true"] .verse-text,
 body[data-auto-fit="true"] .verse-text * {
     white-space: pre;
     overflow-wrap: normal;
     word-break: normal;
 }
-body.background-hidden .verse-container { background: transparent !important; }
-.title-card .verse-text { width: 100%; }
+
+body.background-hidden .verse-container {
+    background: transparent !important;
+}
+
+.title-card .verse-text {
+    width: 100%;
+}
+
 .title-card .hymn-cover-title {
     color: var(--cover-title-color, var(--verse-text-color)) !important;
     font-size: calc(var(--verse-font-size) * var(--cover-title-scale, 1)) !important;
@@ -82,6 +149,7 @@ body.background-hidden .verse-container { background: transparent !important; }
     letter-spacing: var(--cover-title-spacing, 0);
     line-height: 1.15 !important;
 }
+
 .title-card .verse-text .hymn-cover-author {
     margin-top: .65em;
     color: var(--cover-title-color, var(--verse-text-color)) !important;
@@ -91,6 +159,7 @@ body.background-hidden .verse-container { background: transparent !important; }
     white-space: normal;
     overflow-wrap: anywhere;
 }
+
 .title-card .hymn-cover-section {
     margin-top: 1.2em;
     padding-top: .85em;
@@ -100,18 +169,24 @@ body.background-hidden .verse-container { background: transparent !important; }
     font-weight: 400;
     line-height: 1.5 !important;
 }
-.title-card .verse-reference { display: none; }
+
+.title-card .verse-reference {
+    display: none;
+}
+
 .verse-container .verse-text .hymn-response {
     font-size: calc(var(--verse-font-size) * .86) !important;
     font-style: italic;
     font-weight: 400;
     opacity: .94;
 }
+
 .verse-container .verse-text .hymn-mark {
     font-size: calc(var(--verse-font-size) * .48) !important;
     line-height: 0 !important;
     vertical-align: super;
 }
+
 .verse-container .verse-text .hymn-note,
 .title-card .verse-text .hymn-cover-note {
     font-size: calc(var(--verse-font-size) * .40) !important;
@@ -119,6 +194,7 @@ body.background-hidden .verse-container { background: transparent !important; }
     font-weight: 400;
     opacity: .88;
 }
+
 .title-card .verse-text .hymn-cover-note {
     margin-top: .85em;
     white-space: normal;

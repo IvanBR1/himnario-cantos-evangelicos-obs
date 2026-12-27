@@ -4,8 +4,10 @@ const path = require('node:path');
 const ROOT = path.resolve(__dirname, '..');
 const DATABASE_PATH = path.join(ROOT, 'data', 'himnario.db.json');
 const SOURCE_DIRECTORY = path.join(ROOT, 'fuentes');
-const CREDIT_ROLES = { autor: 'author', traductor: 'translator', letrista: 'lyricist', compositor: 'composer',
-  arreglista: 'arranger', adaptador: 'adapter', referencia: 'source' };
+const CREDIT_ROLES = {
+  autor: 'author', traductor: 'translator', letrista: 'lyricist', compositor: 'composer',
+  arreglista: 'arranger', adaptador: 'adapter', referencia: 'source'
+};
 const PART_TYPES = { estrofa: 'verse', coro: 'chorus', repeticion: 'repetition', indicacion: 'instruction' };
 
 function trimBlankEdges(lines) {
@@ -67,10 +69,12 @@ function parseSource(text, filename = '<fuente>') {
     requireValue(content.some(line => line.trim()), 'Parte sin letra');
     const position = hymn.parts.length + 1;
     const depth = Math.max(0, ...content.flatMap(line => [...line.matchAll(/:{2,}/gu)].map(match => match[0].length)));
-    hymn.parts.push({ id: position, position, type: part.type, label: part.label, number: part.number,
+    hymn.parts.push({
+      id: position, position, type: part.type, label: part.label, number: part.number,
       explicitNumber: part.number !== null, repeatMarked: depth >= 2, repeatDepth: depth || null,
       text: content.join('\n'), lines: content, sourceText: sourceLines.join('\n'),
-      ...(Object.keys(annotations).length ? { annotations } : {}) });
+      ...(Object.keys(annotations).length ? { annotations } : {})
+    });
     part = null;
   }
   function closeHymn() {
@@ -137,14 +141,18 @@ function parseSource(text, filename = '<fuente>') {
       requireValue(name && extra === undefined, 'La sección necesita código | Nombre');
       if (command === 'seccion') {
         requireValue(/^[IVXLCDM]+$/u.test(code), 'La sección usa un código romano');
-        masterSection = { id: `${collection.id}-${code.toLowerCase()}`, collectionId: collection.id,
-          code, ordinal: romanOrdinal(code), name, sourceCode: code, sourceLabel: `${code}. ${name}`, normalized: false };
+        masterSection = {
+          id: `${collection.id}-${code.toLowerCase()}`, collectionId: collection.id,
+          code, ordinal: romanOrdinal(code), name, sourceCode: code, sourceLabel: `${code}. ${name}`, normalized: false
+        };
         result.masterSections.push(masterSection);
         section = null;
       } else {
         requireValue(masterSection && /^[1-9]\d*$/u.test(code), 'La subsección necesita sección y número positivo');
-        section = { id: `${masterSection.id}-${Number(code)}`, collectionId: collection.id,
-          masterSectionId: masterSection.id, number: Number(code), name, sourceLabel: `${code}. ${name}` };
+        section = {
+          id: `${masterSection.id}-${Number(code)}`, collectionId: collection.id,
+          masterSectionId: masterSection.id, number: Number(code), name, sourceLabel: `${code}. ${name}`
+        };
         result.sections.push(section);
       }
       continue;
@@ -157,12 +165,14 @@ function parseSource(text, filename = '<fuente>') {
         'Usar @himno número [variante] | Título');
       const number = Number(numberMatch[1]);
       const variant = numberMatch[2] || null;
-      hymn = { id: `${collection.id}-${number}${variant || ''}`, collectionId: collection.id,
+      hymn = {
+        id: `${collection.id}-${number}${variant || ''}`, collectionId: collection.id,
         masterSectionId: masterSection?.id || null, sectionId: section?.id || null,
         number, variant, displayNumber: variant ? `${number} ${variant}` : String(number),
         title: title.toLocaleUpperCase('es-MX'), titleLines: [title.toLocaleUpperCase('es-MX')],
         sourceTitle: title, sourceTitleLines: [title], subtitle: null, credits: [], parts: [],
-        source: { file: filename, startLine: lineNumber, endLine: null } };
+        source: { file: filename, startLine: lineNumber, endLine: null }
+      };
       continue;
     }
     requireValue(hymn, `@${command} necesita un himno abierto`);
@@ -191,8 +201,10 @@ function parseSource(text, filename = '<fuente>') {
       requireValue(command !== 'repeticion' || !value, 'Valor inválido para @repeticion');
       requireValue(command !== 'indicacion' || value, 'Valor inválido para @indicacion');
       const number = (command === 'estrofa' || command === 'coro') && numeric ? Number(value) : null;
-      part = { type: PART_TYPES[command], number, lines: [], label: command === 'coro' ? (value ? `Coro ${value}` : 'Coro')
-        : command === 'indicacion' ? `[${value}]` : value || null };
+      part = {
+        type: PART_TYPES[command], number, lines: [], label: command === 'coro' ? (value ? `Coro ${value}` : 'Coro')
+          : command === 'indicacion' ? `[${value}]` : value || null
+      };
     } else requireValue(false, `Directiva desconocida: @${command}`);
   }
   requireValue(hasFormat && result.collections.length, 'Fuente sin formato o colección');
@@ -228,21 +240,31 @@ function buildDatabase(sourceDirectory = SOURCE_DIRECTORY) {
   const collectionRank = new Map(collectionOrder.map((entry, index) => [entry.id, index]));
   const allHymns = [...hymns.values()].sort((a, b) => collectionRank.get(a.collectionId) - collectionRank.get(b.collectionId)
     || a.number - b.number || (a.variant || '').localeCompare(b.variant || ''));
-  return { schemaVersion: 2, description: 'Base local generada desde los TXT estructurados de fuentes/.',
-    collections: collectionOrder.map(entry => ({ ...entry,
-      hymnCount: allHymns.filter(hymn => hymn.collectionId === entry.id).length })),
-    masterSections: [...definitions.masterSections.values()].sort((a, b) => a.ordinal - b.ordinal).map(entry => ({ ...entry,
-      hymnCount: allHymns.filter(hymn => hymn.masterSectionId === entry.id).length })),
-    sections: [...definitions.sections.values()].map(entry => ({ ...entry,
-      hymnCount: allHymns.filter(hymn => hymn.sectionId === entry.id).length })), hymns: allHymns };
+  return {
+    schemaVersion: 2, description: 'Base local generada desde los TXT estructurados de fuentes/.',
+    collections: collectionOrder.map(entry => ({
+      ...entry,
+      hymnCount: allHymns.filter(hymn => hymn.collectionId === entry.id).length
+    })),
+    masterSections: [...definitions.masterSections.values()].sort((a, b) => a.ordinal - b.ordinal).map(entry => ({
+      ...entry,
+      hymnCount: allHymns.filter(hymn => hymn.masterSectionId === entry.id).length
+    })),
+    sections: [...definitions.sections.values()].map(entry => ({
+      ...entry,
+      hymnCount: allHymns.filter(hymn => hymn.sectionId === entry.id).length
+    })), hymns: allHymns
+  };
 }
 
 function importDatabase(databasePath = DATABASE_PATH) {
   const database = buildDatabase();
   fs.mkdirSync(path.dirname(databasePath), { recursive: true });
   fs.writeFileSync(databasePath, `${JSON.stringify(database, null, 2)}\n`, 'utf8');
-  return { path: databasePath, collectionCount: database.collections.length,
-    sectionCount: database.sections.length, hymnCount: database.hymns.length };
+  return {
+    path: databasePath, collectionCount: database.collections.length,
+    sectionCount: database.sections.length, hymnCount: database.hymns.length
+  };
 }
 
 if (require.main === module) {

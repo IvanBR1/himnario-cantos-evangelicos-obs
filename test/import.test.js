@@ -233,7 +233,7 @@ test("prioriza número, título y letra y ordena por número natural", () => {
   const context = vm.createContext({
     document: {
       getElementById: () => element,
-      addEventListener: () => {},
+      addEventListener: () => { },
     },
     window: { BibleThemeDefaults: {} },
   });
@@ -343,7 +343,7 @@ test("reproduce la referencia al Coro 1 del Esforzador 159 sin perderla", () => 
 
 test("conserva letras y conteo por estrofa en los cuatro modos del visualizador", () => {
   const context = vm.createContext({
-    document: { getElementById: () => ({}), addEventListener: () => {} },
+    document: { getElementById: () => ({}), addEventListener: () => { } },
     window: { BibleThemeDefaults: {} },
   });
   vm.runInContext(fs.readFileSync(path.join(ROOT, "public/assets/js/control.js"), "utf8"), context);
@@ -370,8 +370,10 @@ test("conserva letras y conteo por estrofa en los cuatro modos del visualizador"
           return [{ text: part.text, position: index + 1, id: part.id, annotations: part.annotations }];
         }
         return part.lines.flatMap((text, lineIndex) => text.trim()
-          ? [{ text, position: index + 1, id: part.id,
-            annotations: part.annotations?.[lineIndex] ? { 0: part.annotations[lineIndex] } : undefined }]
+          ? [{
+            text, position: index + 1, id: part.id,
+            annotations: part.annotations?.[lineIndex] ? { 0: part.annotations[lineIndex] } : undefined
+          }]
           : []);
       });
       assert.deepEqual(Array.from(result.slice(1), item => item.text), expected.map(item => item.text));

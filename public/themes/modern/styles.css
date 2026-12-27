@@ -1,6 +1,7 @@
 body[data-theme="modern"] {
   background: transparent;
 }
+
 .theme-background,
 .theme-overlay {
   position: fixed;
@@ -9,28 +10,31 @@ body[data-theme="modern"] {
   opacity: 0;
   transition: opacity 0.65s ease;
 }
+
 body.has-verse .theme-background,
 body.has-verse .theme-overlay {
   opacity: 1;
 }
+
 body.background-hidden .theme-background,
 body.background-hidden .theme-overlay {
   opacity: 0;
 }
+
 .modern-background {
   background: url("assets/piano_bg_1.png") center/cover no-repeat;
   filter: saturate(0.95) brightness(0.78);
 }
+
 .modern-overlay {
   background:
-    linear-gradient(
-      180deg,
+    linear-gradient(180deg,
       rgba(0, 0, 0, 0.16),
       rgba(0, 0, 0, 0.04) 35%,
-      rgba(0, 0, 0, 0.58)
-    ),
+      rgba(0, 0, 0, 0.58)),
     radial-gradient(circle at 50% 13%, transparent, rgba(0, 0, 0, 0.45) 75%);
 }
+
 .modern-card {
   display: flex;
   flex-direction: column;
@@ -38,6 +42,7 @@ body.background-hidden .theme-overlay {
   background: var(--verse-container-bg);
   text-shadow: var(--verse-text-shadow);
 }
+
 .modern-card .verse-reference {
   width: min(72%, 720px);
   margin-top: clamp(12px, 1.8vh, 24px);
@@ -48,7 +53,8 @@ body.background-hidden .theme-overlay {
 }
 
 /* Portada del himno */
-.modern-card.title-card, .preview-verse[data-cover-theme="modern"] {
+.modern-card.title-card,
+.preview-verse[data-cover-theme="modern"] {
   --cover-title-color: #fff8e7;
   --cover-section-color: #e4c27c;
   --cover-rule-color: #b99450;

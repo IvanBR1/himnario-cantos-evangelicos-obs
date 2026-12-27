@@ -143,8 +143,10 @@ function loadSequence(preferredIndex = 0) {
 
 function buildDisplaySequence(hymn, mode) {
   const parts = new Map(hymn.parts.map(part => [part.id, part]));
-  const creditLabels = { author: 'Autor', translator: 'Traducción', lyricist: 'Letra',
-    composer: 'Música', arranger: 'Arreglo', adapter: 'Adaptación', source: 'Fuente' };
+  const creditLabels = {
+    author: 'Autor', translator: 'Traducción', lyricist: 'Letra',
+    composer: 'Música', arranger: 'Arreglo', adapter: 'Adaptación', source: 'Fuente'
+  };
   const credits = (hymn.credits || []).map(credit =>
     `${creditLabels[credit.role]}: ${credit.name}${credit.details ? ' ' + credit.details : ''}`);
   const titleCard = {
@@ -544,14 +546,14 @@ function toggleSettings(open) {
 
 document.addEventListener('DOMContentLoaded', async () => {
   let saved = {};
-  try { saved = JSON.parse(localStorage.getItem('hymnalControlState') || '{}'); } catch {}
+  try { saved = JSON.parse(localStorage.getItem('hymnalControlState') || '{}'); } catch { }
   selectedThemeId = window.BibleThemeRegistry.has(saved.themeId) ? saved.themeId : 'classic';
   themeSettings = { ...getThemeDefaults(), ...(saved.themeSettings || {}) };
   isVisible = Boolean(saved.visible);
   elements.visibility.checked = isVisible;
   elements.mode.value = saved.mode === 'performance' && saved.displayMode === 'lines' ? 'performanceLines'
     : saved.mode === 'source' && saved.displayMode === 'lines' ? 'lines'
-    : ['source', 'performance', 'lines', 'performanceLines'].includes(saved.mode) ? saved.mode : 'source';
+      : ['source', 'performance', 'lines', 'performanceLines'].includes(saved.mode) ? saved.mode : 'source';
   $('obs-url').textContent = `${window.location.origin}/visualizador/`;
 
   renderThemeCards(); syncThemeSettingsUI(); sendThemeSettings();
