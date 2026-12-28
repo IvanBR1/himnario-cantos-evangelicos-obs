@@ -1,0 +1,39 @@
+html.settings-open,
+html.settings-open body {
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+.settings-drawer {
+  position: fixed;
+  z-index: 2001;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: #171a1f;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  overflow: hidden;
+  --settings-padding: 15px;
+}
+
+.settings-drawer > .settings-header {
+  position: relative;
+  top: auto;
+  margin: 0;
+  padding: var(--settings-padding);
+  background: inherit;
+}
+
+.settings-drawer > .settings-body {
+  min-height: 0;
+  padding: var(--settings-padding);
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.settings-drawer[hidden] { display: none; }
+body[data-panel-appearance="compact"] .settings-drawer { --settings-padding: 10px; }
+body[data-panel-appearance="minimal"] .settings-drawer { --settings-padding: 6px; }
+.settings-body > *, .settings-grid > * { min-width: 0; }

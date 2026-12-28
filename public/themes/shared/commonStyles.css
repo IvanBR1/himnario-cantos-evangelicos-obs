@@ -134,8 +134,32 @@ body[data-auto-fit="true"] .verse-text * {
     word-break: normal;
 }
 
-body.background-hidden .verse-container {
-    background: transparent !important;
+#scene-background {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    visibility: hidden;
+}
+body.has-verse #scene-background { visibility: visible; }
+#scene-background[data-type="color"] { background: var(--scene-color); }
+#scene-background[data-type="image"] { opacity: var(--scene-opacity); }
+#scene-background img { display: none; }
+#scene-background[data-type="image"] img[src] {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(var(--scene-brightness, 1));
+}
+@media (prefers-reduced-motion: no-preference) {
+    body.has-verse #scene-background.animate-background[data-type="image"] img[src] {
+        animation: background-drift 18s ease-in-out infinite alternate;
+    }
+}
+@keyframes background-drift {
+    from { transform: scale(1.04); }
+    to { transform: scale(1.12) translate3d(-1.5%, 1%, 0); }
 }
 
 .title-card .verse-text {

@@ -10,6 +10,40 @@
   let verseReference;
   let fitFrame;
   let activeContent = {};
+  const scene = document.getElementById('scene-background');
+  const sceneImage = document.getElementById('scene-image');
+  let imageKey;
+  let imageUrl;
+
+  async function applyScene() {
+    const safe = window.BibleThemeUtilities;
+    const type = activeSettings.backgroundType;
+    scene.dataset.type = type;
+    const fit = activeSettings.backgroundFit;
+    sceneImage.style.objectFit = fit === 'stretch' ? 'fill' : fit === 'contain' ? 'contain' : 'cover';
+    sceneImage.style.objectPosition = fit === 'cover' ? activeSettings.backgroundPosition : 'center';
+    scene.classList.toggle('animate-background', Boolean(activeSettings.imageAnimation));
+    const colorOpacity = safe.clamp(activeSettings.colorOpacity, 0, 100, 88) / 100;
+    scene.style.setProperty('--scene-color', safe.hexToRgba(activeSettings.backgroundColor, colorOpacity));
+    scene.style.setProperty('--scene-opacity', safe.clamp(activeSettings.imageOpacity, 0, 100, 100) / 100);
+    scene.style.setProperty('--scene-brightness', 1 - safe.clamp(activeSettings.backgroundShade, 0, 100, 0) / 100);
+    const key = type === 'image' ? activeSettings.imageKey : '';
+    if (key === imageKey) return;
+    imageKey = key;
+    sceneImage.removeAttribute('src');
+    if (imageUrl) URL.revokeObjectURL(imageUrl);
+    imageUrl = null;
+    if (!key) return;
+    try {
+      const file = await window.HymnBackground(null, key);
+      if (key === imageKey && file) {
+        imageUrl = URL.createObjectURL(file);
+        sceneImage.src = imageUrl;
+      }
+    } catch (error) {
+      console.error('No se pudo cargar el fondo.', error);
+    }
+  }
 
   function renderContent(content) {
     activeContent = content;
@@ -104,13 +138,14 @@
     root.style.setProperty('--verse-font-family', activeSettings.fontFamily);
     root.style.setProperty('--verse-font-size', `${safe.clamp(activeSettings.fontSize, 18, 96, 52)}px`);
     root.style.setProperty('--verse-reference-size', `${safe.clamp(activeSettings.referenceSize, 14, 64, 32)}px`);
-    root.style.setProperty('--verse-text-color', activeSettings.textColor);
-    root.style.setProperty('--verse-container-bg', safe.hexToRgba(activeSettings.backgroundColor, safe.clamp(activeSettings.backgroundOpacity, 0, 100, 88) / 100));
+    const themeColors = getDefaults();
+    root.style.setProperty('--verse-text-color', themeColors.textColor);
+    root.style.setProperty('--verse-container-bg', safe.hexToRgba(themeColors.backgroundColor, themeColors.backgroundOpacity / 100));
     root.style.setProperty('--verse-text-align', activeSettings.textAlign);
     root.style.setProperty('--verse-line-height', safe.clamp(activeSettings.lineHeight, .8, 2.5, 1.2));
     root.style.setProperty('--verse-padding', `${safe.clamp(activeSettings.padding, 0, 120, 32)}px`);
     root.style.setProperty('--verse-max-width', `${safe.clamp(activeSettings.maxWidth, 320, 1800, 1120)}px`);
-    body.classList.toggle('background-hidden', activeSettings.backgroundVisible === false);
+    applyScene();
     setEffect(activeSettings.textEffect);
     scheduleFit();
   }
@@ -164,15 +199,26 @@
     try { processCommand(JSON.parse(raw)); } catch (error) { console.error('Comando de himnario inválido:', error); }
   }
 
+  function receiveBackground() {
+    const raw = localStorage.getItem('hymnalBackgroundSettings');
+    if (!raw) return;
+    Object.assign(activeSettings, JSON.parse(raw));
+    applyScene();
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     const savedTheme = JSON.parse(localStorage.getItem('hymnalThemeSettings') || '{}');
     if (!preferredTheme && savedTheme.themeId && window.BibleThemeRegistry.has(savedTheme.themeId)) selectedThemeId = savedTheme.themeId;
     renderTheme(selectedThemeId);
     applySettings(savedTheme.settings || {});
     hideVerse();
-    window.addEventListener('storage', event => { if (event.key === 'hymnalDisplayCommand') receiveCommand(); });
+    window.addEventListener('storage', event => {
+      if (event.key === 'hymnalDisplayCommand') receiveCommand();
+      if (event.key === 'hymnalBackgroundSettings') receiveBackground();
+    });
     window.addEventListener('resize', scheduleFit);
     if (document.fonts?.ready) document.fonts.ready.then(scheduleFit);
     receiveCommand();
+    receiveBackground();
   });
 }());

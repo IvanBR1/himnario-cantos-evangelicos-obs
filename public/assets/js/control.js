@@ -7,8 +7,7 @@ const elements = {
   meta: $('selection-meta'), title: $('selected-hymn-title'), section: $('selected-hymn-section'),
   previewCurrent: $('preview-current'), previewNext: $('preview-next'), currentType: $('current-type'),
   databaseStatus: $('database-status'), themeList: $('theme-list'),
-  settingsButton: $('settings-button'), settingsDrawer: $('settings-drawer'), settingsClose: $('settings-close'),
-  settingsScrim: $('settings-scrim'), reset: $('reset-theme-settings')
+  reset: $('reset-theme-settings')
 };
 
 let collections = [];
@@ -33,9 +32,12 @@ const controls = {
   horizontalAlign: $('horizontal-align'), verticalAlign: $('vertical-align'), autoFit: $('auto-fit-toggle'),
   fontFamily: $('font-family'), fontSize: $('font-size'),
   referenceSize: $('reference-size'),
-  textColor: $('text-color'), textAlign: $('text-align'), lineHeight: $('line-height'),
+  textAlign: $('text-align'), lineHeight: $('line-height'),
   backgroundColor: $('background-color'), backgroundOpacity: $('background-opacity'),
-  backgroundVisible: $('background-toggle'), padding: $('padding'), maxWidth: $('max-width'), textEffect: $('text-effect')
+  colorOpacity: $('background-color-opacity'), imageAnimation: $('image-animation'),
+  backgroundType: $('background-type'), backgroundShade: $('background-shade'),
+  backgroundFit: $('background-fit'),
+  padding: $('padding'), maxWidth: $('max-width'), textEffect: $('text-effect')
 };
 
 function setDatabaseStatus(state, message) {
@@ -89,6 +91,7 @@ function sendCommand(command) {
 }
 
 function sendThemeSettings() {
+  localStorage.removeItem('hymnalBackgroundSettings');
   localStorage.setItem('hymnalSelectedTheme', selectedThemeId);
   localStorage.setItem('hymnalThemeSettings', JSON.stringify({ themeId: selectedThemeId, settings: themeSettings }));
   sendCommand({ action: 'theme-settings', themeId: selectedThemeId, settings: themeSettings });
@@ -481,20 +484,37 @@ function getThemeDefaults() {
 }
 
 function updateSettingOutputs() {
-  const units = { 'reference-size': ' px', 'font-size': ' px', 'line-height': '', 'background-opacity': '%', padding: ' px', 'max-width': ' px' };
+  const units = { 'reference-size': ' px', 'font-size': ' px', 'line-height': '', 'background-color-opacity': '%', 'background-opacity': '%', 'background-shade': '%', padding: ' px', 'max-width': ' px' };
   Object.entries(units).forEach(([id, unit]) => { $(`${id}-value`).textContent = `${$(id).value}${unit}`; });
+  $('background-color-fields').hidden = themeSettings.backgroundType !== 'color';
+  $('background-image-fields').hidden = themeSettings.backgroundType !== 'image';
+  $('anchor-button').hidden = themeSettings.backgroundFit !== 'cover';
+  if (themeSettings.backgroundType !== 'image' || themeSettings.backgroundFit !== 'cover') $('anchor-popover').open = false;
+  for (const button of $('background-anchors').querySelectorAll('button')) {
+    const selected = button.dataset.position === themeSettings.backgroundPosition;
+    button.classList.toggle('selected', selected);
+    button.setAttribute('aria-pressed', String(selected));
+  }
+  $('background-file-button').classList.toggle('has-file', Boolean(themeSettings.imageName));
+  $('background-file-name').textContent = themeSettings.imageName || '';
+  $('background-file-button').setAttribute('aria-label', themeSettings.imageKey
+    ? 'Quitar imagen de fondo. Arrastra otra imagen para reemplazarla.'
+    : 'Elegir o arrastrar imagen de fondo');
+  $('background-file-status').textContent = '';
 }
 
 function syncThemeSettingsUI() {
   const values = {
     horizontalAlign: themeSettings.horizontalAlign, verticalAlign: themeSettings.verticalAlign,
-    fontSize: themeSettings.fontSize, textColor: themeSettings.textColor,
+    fontSize: themeSettings.fontSize,
     referenceSize: themeSettings.referenceSize,
     textAlign: themeSettings.textAlign, lineHeight: themeSettings.lineHeight, backgroundColor: themeSettings.backgroundColor,
-    backgroundOpacity: themeSettings.backgroundOpacity, padding: themeSettings.padding, maxWidth: themeSettings.maxWidth, textEffect: themeSettings.textEffect
+    colorOpacity: themeSettings.colorOpacity,
+    backgroundType: themeSettings.backgroundType, backgroundShade: themeSettings.backgroundShade, backgroundFit: themeSettings.backgroundFit,
+    backgroundOpacity: themeSettings.imageOpacity, padding: themeSettings.padding, maxWidth: themeSettings.maxWidth, textEffect: themeSettings.textEffect
   };
   Object.entries(values).forEach(([key, value]) => { controls[key].value = value; });
-  controls.backgroundVisible.checked = themeSettings.backgroundVisible !== false;
+  controls.imageAnimation.checked = Boolean(themeSettings.imageAnimation);
   controls.autoFit.checked = themeSettings.autoFit !== false;
   controls.fontSize.disabled = controls.autoFit.checked;
   controls.fontSize.closest('.settings-grid')?.classList.toggle('auto-fit-active', controls.autoFit.checked);
@@ -512,8 +532,11 @@ function renderThemeCards() {
       <span class="theme-swatch theme-swatch-${theme.id}"></span><span><strong>${theme.name}</strong></span>
     </button>`).join('');
   elements.themeList.querySelectorAll('.theme-card').forEach(card => card.addEventListener('click', () => {
+    const { backgroundType, backgroundColor, colorOpacity, backgroundShade, backgroundFit,
+      backgroundPosition, imageOpacity, imageAnimation, imageKey, imageName } = themeSettings;
     selectedThemeId = card.dataset.theme;
-    themeSettings = getThemeDefaults();
+    themeSettings = { ...getThemeDefaults(), backgroundType, backgroundColor, colorOpacity, backgroundShade,
+      backgroundFit, backgroundPosition, imageOpacity, imageAnimation, imageKey, imageName };
     renderThemeCards(); syncThemeSettingsUI(); sendThemeSettings(); updatePreview();
     if (isVisible) sendCurrentLine();
     saveState();
@@ -522,12 +545,12 @@ function renderThemeCards() {
 
 function updateThemeSettings() {
   themeSettings = {
+    ...themeSettings,
     horizontalAlign: controls.horizontalAlign.value, verticalAlign: controls.verticalAlign.value,
     autoFit: controls.autoFit.checked, fontFamily: controls.fontFamily.value,
-    fontSize: Number(controls.fontSize.value), textColor: controls.textColor.value, textAlign: controls.textAlign.value,
+    fontSize: Number(controls.fontSize.value), textAlign: controls.textAlign.value,
     referenceSize: Number(controls.referenceSize.value),
-    lineHeight: Number(controls.lineHeight.value), backgroundColor: controls.backgroundColor.value,
-    backgroundOpacity: Number(controls.backgroundOpacity.value), backgroundVisible: controls.backgroundVisible.checked,
+    lineHeight: Number(controls.lineHeight.value),
     padding: Number(controls.padding.value), maxWidth: Number(controls.maxWidth.value), textEffect: controls.textEffect.value
   };
   controls.fontSize.disabled = controls.autoFit.checked;
@@ -537,18 +560,37 @@ function updateThemeSettings() {
   saveState();
 }
 
-function toggleSettings(open) {
-  elements.settingsDrawer.classList.toggle('open', open);
-  elements.settingsDrawer.setAttribute('aria-hidden', String(!open));
-  elements.settingsButton.setAttribute('aria-expanded', String(open));
-  elements.settingsScrim.hidden = !open;
+function updateBackgroundSettings() {
+  const background = {
+    backgroundColor: controls.backgroundColor.value,
+    colorOpacity: Number(controls.colorOpacity.value),
+    backgroundType: controls.backgroundType.value,
+    backgroundShade: Number(controls.backgroundShade.value),
+    backgroundFit: controls.backgroundFit.value,
+    backgroundPosition: themeSettings.backgroundPosition,
+    imageOpacity: Number(controls.backgroundOpacity.value),
+    imageAnimation: controls.imageAnimation.checked,
+    imageKey: themeSettings.imageKey,
+    imageName: themeSettings.imageName
+  };
+  Object.assign(themeSettings, background);
+  updateSettingOutputs();
+  localStorage.setItem('hymnalThemeSettings', JSON.stringify({ themeId: selectedThemeId, settings: themeSettings }));
+  localStorage.setItem('hymnalBackgroundSettings', JSON.stringify(background));
+  saveState();
 }
+
 
 document.addEventListener('DOMContentLoaded', async () => {
   let saved = {};
   try { saved = JSON.parse(localStorage.getItem('hymnalControlState') || '{}'); } catch { }
   selectedThemeId = window.BibleThemeRegistry.has(saved.themeId) ? saved.themeId : 'classic';
   themeSettings = { ...getThemeDefaults(), ...(saved.themeSettings || {}) };
+  if (themeSettings.backgroundType === 'none') {
+    themeSettings.backgroundType = 'image';
+    themeSettings.imageKey = '';
+    themeSettings.imageName = '';
+  }
   isVisible = Boolean(saved.visible);
   elements.visibility.checked = isVisible;
   elements.mode.value = saved.mode === 'performance' && saved.displayMode === 'lines' ? 'performanceLines'
@@ -601,18 +643,77 @@ document.addEventListener('DOMContentLoaded', async () => {
     saveState();
   });
 
-  [controls.referenceSize, controls.fontSize, controls.lineHeight, controls.backgroundOpacity, controls.padding, controls.maxWidth].forEach(input => input.addEventListener('input', updateThemeSettings));
-  [controls.horizontalAlign, controls.verticalAlign, controls.autoFit, controls.fontFamily, controls.textColor, controls.textAlign, controls.backgroundColor, controls.backgroundVisible, controls.textEffect].forEach(input => input.addEventListener('change', updateThemeSettings));
+  [controls.referenceSize, controls.fontSize, controls.lineHeight, controls.padding, controls.maxWidth].forEach(input => input.addEventListener('input', updateThemeSettings));
+  [controls.horizontalAlign, controls.verticalAlign, controls.autoFit, controls.fontFamily, controls.textAlign, controls.textEffect].forEach(input => input.addEventListener('change', updateThemeSettings));
+  [controls.backgroundOpacity, controls.colorOpacity, controls.backgroundShade, controls.backgroundColor].forEach(input => input.addEventListener('input', updateBackgroundSettings));
+  [controls.backgroundType, controls.backgroundFit, controls.imageAnimation].forEach(input => input.addEventListener('change', updateBackgroundSettings));
+  const fileInput = $('background-file');
+  const arrows = ['↖', '↑', '↗', '←', '•', '→', '↙', '↓', '↘'];
+  const labels = ['Arriba izquierda', 'Arriba centro', 'Arriba derecha', 'Centro izquierda', 'Centro', 'Centro derecha', 'Abajo izquierda', 'Abajo centro', 'Abajo derecha'];
+  for (const [row, y] of ['top', 'center', 'bottom'].entries()) {
+    for (const [column, x] of ['left', 'center', 'right'].entries()) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.dataset.position = `${x} ${y}`;
+      button.textContent = arrows[row * 3 + column];
+      button.setAttribute('aria-label', labels[row * 3 + column]);
+      button.addEventListener('click', () => {
+        themeSettings.backgroundPosition = button.dataset.position;
+        $('anchor-popover').open = false;
+        $('anchor-button').focus();
+        updateBackgroundSettings();
+      });
+      $('background-anchors').appendChild(button);
+    }
+  }
+  updateSettingOutputs();
+  document.addEventListener('click', event => {
+    if (!event.target.closest('.anchor-wrap')) $('anchor-popover').open = false;
+  });
+  const fileButton = $('background-file-button');
+  async function loadBackgroundFile(file) {
+    if (!file || fileButton.disabled) return;
+    const imageKey = Date.now().toString();
+    fileButton.disabled = true;
+    try {
+      if (!file.type.startsWith('image/')) throw new Error('Archivo inválido');
+      await window.HymnBackground(file, imageKey);
+      themeSettings.imageKey = imageKey;
+      themeSettings.imageName = file.name;
+      updateBackgroundSettings();
+    } catch {
+      $('background-file-status').textContent = 'No se pudo guardar la imagen.';
+    } finally {
+      fileButton.disabled = false;
+      fileInput.value = '';
+    }
+  }
+  fileButton.addEventListener('click', () => {
+    if (!themeSettings.imageKey) {
+      fileInput.click();
+      return;
+    }
+    themeSettings.imageKey = '';
+    themeSettings.imageName = '';
+    updateBackgroundSettings();
+  });
+  fileInput.addEventListener('change', () => loadBackgroundFile(fileInput.files[0]));
+  fileButton.addEventListener('dragover', event => {
+    event.preventDefault();
+    fileButton.classList.add('is-dragging');
+  });
+  fileButton.addEventListener('dragleave', () => fileButton.classList.remove('is-dragging'));
+  fileButton.addEventListener('drop', event => {
+    event.preventDefault();
+    fileButton.classList.remove('is-dragging');
+    loadBackgroundFile(event.dataTransfer.files[0]);
+  });
   elements.reset.addEventListener('click', () => { themeSettings = getThemeDefaults(); syncThemeSettingsUI(); sendThemeSettings(); if (isVisible) sendCurrentLine(); saveState(); });
-  elements.settingsButton.addEventListener('click', () => toggleSettings(!elements.settingsDrawer.classList.contains('open')));
-  elements.settingsClose.addEventListener('click', () => toggleSettings(false));
-  elements.settingsScrim.addEventListener('click', () => toggleSettings(false));
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape' && $('program-panel').open) {
       $('program-panel').open = false;
       $('program-panel').querySelector('summary').focus();
     }
-    if (event.key === 'Escape') toggleSettings(false);
     if (event.key === 'ArrowLeft' && !['INPUT', 'SELECT', 'TEXTAREA'].includes(document.activeElement.tagName)) selectLine(currentIndex - 1);
     if (event.key === 'ArrowRight' && !['INPUT', 'SELECT', 'TEXTAREA'].includes(document.activeElement.tagName)) selectLine(currentIndex + 1);
   });

@@ -8,11 +8,11 @@
     };
 
     ['shared/defaults.js', 'shared/utilities.js']
-        .forEach(file => document.write(`<script src="/themes/${file}?v=20261108-cover2"><` + '/script>'));
+        .forEach(file => document.write(`<script src="/themes/${file}?v=20261227-fondos"><` + '/script>'));
 
     // Único punto de alta: cada entrada aporta su configuración y su hoja de estilos.
     ['classic', 'modern', 'minimal', 'cinematic', 'broadcast', 'glass', 'editorial', 'neon', 'ribbon', 'spotlight'].forEach(theme => {
-        document.write(`<link rel="stylesheet" href="/themes/${theme}/styles.css?v=20261108-cover2">`);
-        document.write(`<script src="/themes/${theme}/config.js?v=20261108-cover2"><` + '/script>');
+        document.write(`<link rel="stylesheet" href="/themes/${theme}/styles.css?v=20261227-fondos">`);
+        document.write(`<script src="/themes/${theme}/config.js?v=20261227-fondos"><` + '/script>');
     });
 }());
