@@ -152,10 +152,9 @@ body.has-verse #scene-background { visibility: visible; }
     object-fit: cover;
     filter: brightness(var(--scene-brightness, 1));
 }
-@media (prefers-reduced-motion: no-preference) {
-    body.has-verse #scene-background.animate-background[data-type="image"] img[src] {
-        animation: background-drift 18s ease-in-out infinite alternate;
-    }
+/* El operador activa este movimiento de forma explícita para la salida en vivo. */
+body.has-verse #scene-background.animate-background[data-type="image"] #scene-image[src] {
+    animation: background-drift 18s ease-in-out infinite alternate;
 }
 @keyframes background-drift {
     from { transform: scale(1.04); }
